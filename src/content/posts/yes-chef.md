@@ -48,6 +48,8 @@ The course went well again. Michele was a huge help this year. She taught how to
 
 ![](https://images.kenchinpurcell.com/Cooking26%20-%208.jpeg)
 
-Darin and I had a good time being nerdy cooks. Darin is very much into weighing _everything_ by grams, 
+Darin and I had a good time being nerdy cooks. This year Darin is very much into weighing _everything_ by grams, a trend I may have started last year when I commented on why he didn’t measure out everything in his waffle batter by weight, no need to get measuring cups dirty. Now that he has salad recipes measured out by the gram I leaned the other way and became the taste-it-and-decide cook.
+
+![](https://images.kenchinpurcell.com/Cooking26%20-%206.jpeg)
 
 — Ken

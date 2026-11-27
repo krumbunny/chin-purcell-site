@@ -48,16 +48,16 @@ I’ll say up front that the course went well, people liked Darin and I and our 
 
 Leading up to this weekend I was consumed by planning: the menu, recipes, quantities, how to logistically have everyone participate giving the kitchen layout, timing (so much timing), giving people breaks and so on. It was a project. That’s what was on my mind - putting on a cooking class. 
 
-But in a quiet moment after the first full day, with just the four of us leaders, Joleen lays out a whole other dimension that was not on my radar: _The Group Dynamics_. We are talking about a group of 14 women and one husband (male guests are rare at Big Raven), and Joleen laid out for me who was clique-ing with who, who was in and who was being left out, who was complaining and so on. While I was buzzing around being Mr Food Engineer Joleen was interacting, gathering feedback and doing a little influencing. Her goal was a unified group of 15, but we had The Sisters, The Returning Guests, The Couple and so on. I realized that to do this well you not only need to put on a class and handle the logistics well but you also need to be very in tune with everyone’s mood and interactions.
+But in a quiet moment after the first full day, with just the four of us leaders, Joleen lays out a whole other dimension that was not on my radar: _The Group Dynamics_. We are talking about a group of 14 women and one husband (male guests are rare at Big Raven), and Joleen laid out for me who was clique-ing with who, who was in and who was being left out, who was complaining and so on. While I was buzzing around being Mr Food Engineer Joleen was interacting, gathering feedback and doing a little influencing. Her goal was a unified group of 15, but we had The Sisters, The Returning Guests, The Couple and so on. I realized that to do this well you not only need to put on a class and handle the logistics but you also need to be very in tune with everyone’s mood and interactions.
 
-That said, the course went well again. Michele was a huge help this year. She taught how to make zong-zi and made apple pies and butter mochi for desserts.
+That said, the course was a success. Michele was a huge help this year. She taught how to make zong-zi and made apple pies and butter mochi for desserts.
 
 ![](https://images.kenchinpurcell.com/Cooking26%20-%207.jpeg)
 
 ![](https://images.kenchinpurcell.com/Cooking26%20-%208.jpeg)
 
-Darin and I had a good time being nerdy cooks. This year Darin is very much into weighing _everything_ by grams, a trend I may have started last year when I commented on why he didn’t measure out the waffle batter by weight, no need to get measuring cups dirty. Now Darin has all his recipes by gram weight. I mean, he has _salad_ recipes measured out by the gram. I leaned the other way and became the taste-it-and-decide cook this year.
+Darin and I had a good time being nerdy cooks. This year Darin is very much into weighing _everything_ in grams, a trend I may have started last year when I off-hand commented on why he didn’t measure out the waffle batter by weight, no need to get measuring cups dirty. Now Darin has all his recipes by gram weight. I mean, he has _salad_ recipes measured out by the gram. I leaned the other way and became the taste-it-and-decide cook.
 
-I’m signed up again! But next year I’m going to take a break on introducing Midwesterners to new Asian foods. Some people like it but others don’t, especially the different textures. So next year is going to be more familiar tastes. What I really want to do is La Chasse!
+I’m signed up again for 2027! But next year I’m going to take a break on introducing Midwesterners to new Asian foods. The adventurous eaters like it but others don’t, especially the different textures. So next year is going to be more familiar tastes. What I really want to do is La Chasse!
 
 ![](https://images.kenchinpurcell.com/Cooking26%20-%204.jpeg)

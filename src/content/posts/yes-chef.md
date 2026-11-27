@@ -38,7 +38,7 @@ But selling entails having the website give Darin and myself the title “Execut
 
 Here I am in the back kitchen making a stir fry.
 
-Big Raven normally has room for 14 guests plus us in a cottage. A third sister talked her way in, making a very full house of 15 guests plus us four. All together we are cooking for 20. The retreat started on Thursday evening and wound up Sunday morning, with two full days of cooking class plus Thursday dinner and Sunday breakfast. It’s a lot of food! The first task was for Darin and I to set the menu. I took Friday and Darin took Saturday. Then it was off to La Crosse to load up Darin’s truck with groceries at Sam’s Club and the like, then back to the farm to pack the two commercial refrigerators full. Think in terms of your a weekly grocery run for a family of four, times five.
+Big Raven normally has room for 14 guests plus us in a cottage. A third sister talked her way in, making a very full house of 15 guests plus us four. All together we were cooking for 20. The retreat started on Thursday evening and wound up Sunday morning, with two full days of cooking class plus Thursday dinner and Sunday breakfast. It’s a lot of food! The first task was for Darin and I to set the menu. I took Friday and Darin took Saturday. Then it was off to La Crosse to load up Darin’s truck with groceries at Sam’s Club and the like, then back to the farm to pack the two commercial refrigerators full. Think in terms of your a weekly grocery run for a family of four, times five.
 
 ![](https://images.kenchinpurcell.com/Cooking26%20-%203.jpeg "Gojira")
 

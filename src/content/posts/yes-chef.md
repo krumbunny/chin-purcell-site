@@ -28,32 +28,34 @@ The house is decorated everywhere with Joleen’s art, mostly using old books.
 
 ![](https://images.kenchinpurcell.com/Cooking26%20-%209.jpeg)
 
-The most uncomfortable thing about the week for me is the selling. I’m an under-promise over-deliver kind of guy, which works great for ongoing relationships but doesn’t get new people in the door. Joleen gets them in the door, and I’m sure without her Big Raven wouldn’t have been able to go from zero that it’s at now.
+The most uncomfortable thing about the week for me is the selling. I’m an under-promise over-deliver kind of guy, which works great for ongoing relationships but in a business context doesn’t get new people in the door. Joleen gets them in the door, and I’m sure without her Big Raven wouldn’t have been able to go from zero to where it’s at now.
 
-But that entails having the website title Darin and myself with “Executive Chef”. Which I am a little uncomfortable with, because while vague the term implies that I have some kind of professional cooking experience, which I do not except for a summer making soup at the [Pioneer Boulangerie](https://opnews.substack.com/p/the-street-seen-pioneer-boulangerie?r=1j61v&utm_medium=ios) fifty years ago. But that’s what it takes to bootstrap. So Darin and I put on our chef shirts and dive in.
+But selling entails having the website give Darin and myself the title “Executive Chef”. Which I am a little uncomfortable with, because while vague the term implies that I have some kind of professional cooking experience, which I do not except for a summer making soup at the [Pioneer Boulangerie](https://opnews.substack.com/p/the-street-seen-pioneer-boulangerie?r=1j61v&utm_medium=ios) fifty years ago. But that’s what it takes to bootstrap. So Darin and I put on our chef shirts and dive in.
 
 ![](https://images.kenchinpurcell.com/Cooking26%20-%206.jpeg)
 
 Here I am in the back kitchen making a stir fry.
 
-Big Raven normally has room for 14 guests plus us in a cottage. A third sister talked her way in, making 15 guests plus us four, so all together we are cooking for 20. The retreat started on Thursday evening and wound up Sunday morning, with two full days of cooking class plus Thursday dinner and Sunday breakfast. It’s a lot of food! The first task was for Darin and I to set the menu. I took Friday and Darin took Saturday. Then it was off to La Crosse to load up Darin’s truck with groceries, then back to the farm to pack the two commercial refrigerators full. Think in terms of your a weekly grocery run for a family of four, times five.
+Big Raven normally has room for 14 guests plus us in a cottage. A third sister talked her way in, making a very full house of 15 guests plus us four. All together we are cooking for 20. The retreat started on Thursday evening and wound up Sunday morning, with two full days of cooking class plus Thursday dinner and Sunday breakfast. It’s a lot of food! The first task was for Darin and I to set the menu. I took Friday and Darin took Saturday. Then it was off to La Crosse to load up Darin’s truck with groceries at Sam’s Club and the like, then back to the farm to pack the two commercial refrigerators full. Think in terms of your a weekly grocery run for a family of four, times five.
 
 ![](https://images.kenchinpurcell.com/Cooking26%20-%203.jpeg "Gojira")
 
 I brought my Japanese maekake apron along and I gave Darin his own maekake too, adorned with Godzilla (the katakana reads go-ji-ra).
 
-I’ll say up front that the course went well, people liked Darin and I and our camaraderie, and the reviews were good. That said, I realized that I’m just not fully cut out for being a retreat leader. Once a year is perfect. Leading up to this weekend I was consumed by planning: the menu, recipes, quantities, how to logistically have everyone participate giving the kitchen layout, timing (so much timing), giving people breaks and so on. And that’s what’s on my mind - putting on a cooking class. 
+I’ll say up front that the course went well, people liked Darin and I and our camaraderie, they loved Michele, and the reviews were good. That said, I realized that I’m just not fully cut out for being a retreat leader. It’s a struggle for me to keep up with all the new faces and the interactions. Once a year is perfect. 
 
-But at a quiet moment with just the four of us leaders late on Friday evening Joleen lays out a whole other dimension that was not on my radar: _The Group Dynamics_. We are talking about a group of 14 women and one husband (male guests are rare at Big Raven), and Joleen laid out for me who was clique-ing with who, who was in and who was being left out, who was complaining and so on. While I was buzzing around being Mr Engineer Joleen was interacting, gathering feedback and doing a little influencing. Her goal was a unified group of 15, but we had The Sisters, The Returning Guests, The Couple and so on. 
+Leading up to this weekend I was consumed by planning: the menu, recipes, quantities, how to logistically have everyone participate giving the kitchen layout, timing (so much timing), giving people breaks and so on. It was a project. That’s what was on my mind - putting on a cooking class. 
 
-The course went well again. Michele was a huge help this year. She taught how to make zong-zi and made apple pies and butter mochi for desserts.
+But in a quiet moment after the first full day, with just the four of us leaders, Joleen lays out a whole other dimension that was not on my radar: _The Group Dynamics_. We are talking about a group of 14 women and one husband (male guests are rare at Big Raven), and Joleen laid out for me who was clique-ing with who, who was in and who was being left out, who was complaining and so on. While I was buzzing around being Mr Food Engineer Joleen was interacting, gathering feedback and doing a little influencing. Her goal was a unified group of 15, but we had The Sisters, The Returning Guests, The Couple and so on. I realized that to do this well you not only need to put on a class and handle the logistics well but you also need to be very in tune with everyone’s mood and interactions.
+
+That said, the course went well again. Michele was a huge help this year. She taught how to make zong-zi and made apple pies and butter mochi for desserts.
 
 ![](https://images.kenchinpurcell.com/Cooking26%20-%207.jpeg)
 
 ![](https://images.kenchinpurcell.com/Cooking26%20-%208.jpeg)
 
-Darin and I had a good time being nerdy cooks. This year Darin is very much into weighing _everything_ by grams, a trend I may have started last year when I commented on why he didn’t measure out everything in his waffle batter by weight, no need to get measuring cups dirty. Now that he has salad recipes measured out by the gram I leaned the other way and became the taste-it-and-decide cook.
+Darin and I had a good time being nerdy cooks. This year Darin is very much into weighing _everything_ by grams, a trend I may have started last year when I commented on why he didn’t measure out the waffle batter by weight, no need to get measuring cups dirty. Now Darin has all his recipes by gram weight. I mean, he has _salad_ recipes measured out by the gram. I leaned the other way and became the taste-it-and-decide cook this year.
 
-I signed up for next year again! 
+I’m signed up again! But next year I’m going to take a break on introducing Midwesterners to new Asian foods. Some people like it but others don’t, especially the different textures. So next year is going to be more familiar tastes. What I really want to do is La Chasse!
 
-— Ken
+![](https://images.kenchinpurcell.com/Cooking26%20-%204.jpeg)

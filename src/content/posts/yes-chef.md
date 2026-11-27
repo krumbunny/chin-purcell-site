@@ -2,8 +2,8 @@
 title: Yes Chef
 date: 2026-11-26
 category:
-  - draft
   - travel
+  - cooking
 heroImage: https://images.kenchinpurcell.com/Cooking26%20-%205.jpeg
 heroImageAlt: ''
 tags: []

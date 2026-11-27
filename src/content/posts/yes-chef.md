@@ -30,9 +30,9 @@ The house is decorated everywhere with Joleen’s art, mostly using old books.
 
 ![](https://images.kenchinpurcell.com/Cooking26%20-%209.jpeg)
 
-The most uncomfortable thing about the week, for me, is the selling. I’m an under-promise over-deliver kind of guy, which works great for ongoing relationships but in a business context doesn’t get new people in the door. Joleen gets them in the door, and I’m sure without her Big Raven wouldn’t have been able to go from zero to where it’s at now.
+The most uncomfortable thing about the week, for me, is the marketing. I’m an under-promise over-deliver kind of guy, which works great for ongoing relationships but in a business context doesn’t get new people in the door. Joleen gets them in the door, and I’m sure without her Big Raven wouldn’t have been able to go from zero to where it’s at now.
 
-But selling entails having the website give Darin and myself the title “Executive Chef”. Which I am a little uncomfortable with, because while vague the term implies that I have some kind of professional cooking experience, which I do not except for a summer making soup at the [Pioneer Boulangerie](https://opnews.substack.com/p/the-street-seen-pioneer-boulangerie?r=1j61v&utm_medium=ios) fifty years ago. But that’s what it takes to bootstrap. So Darin and I put on our chef shirts and dive in.
+But selling entails having the course description describe Darin and myself as “Executive Chef”. Which I am a little uncomfortable with, because, while vague, the does term imply that I have some kind of professional cooking experience, which I do not except for a summer making soup at the [Pioneer Boulangerie](https://opnews.substack.com/p/the-street-seen-pioneer-boulangerie?r=1j61v&utm_medium=ios) fifty years ago. But that’s what it takes to bootstrap. So Darin and I put on our chef shirts and dive in.
 
 ![](https://images.kenchinpurcell.com/Cooking26%20-%206.jpeg)
 

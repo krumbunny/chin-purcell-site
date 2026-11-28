@@ -27,3 +27,13 @@ Delightfully Michiko had the day planned out for us, and I only had a vague idea
 Unfortunately the building wasn’t open yet. The monument is a carved rock and was erected by Sessai Matsuyama in 1821. Matsuyama-san sounds like a J J Audubon for Japanese insects. He published a well regarded set of drawings of grasshoppers, flies and so on, but felt a little guilty about all the bugs that were killed in the process.
 
 We met Paul and Michiko in a coffee shop and waited for the rain to stop. Then we walked over to the lovely and well tended Shinjuku Gyoen garden. We were too late for the chrysanthemum display but the rest of the gardens looked splendid.
+
+
+
+![](https://images.kenchinpurcell.com/j26-monja-p-2-01.jpg)
+
+![](https://images.kenchinpurcell.com/j26-monja-p-2-02.jpg)
+
+![](https://images.kenchinpurcell.com/j26-monja-p-2-03.jpg)
+
+![](https://images.kenchinpurcell.com/j26-monja-p-2-04.jpg)

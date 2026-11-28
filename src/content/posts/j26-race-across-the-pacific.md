@@ -19,9 +19,9 @@ But then last January our friend Michiko said “you should book this particular
 
 So that snowballed into a winter trip with Paul and Michiko, which sounded like too much fun to pass up. We will be festival-ing, we will be onsen-ing, I will be dragging Michele through a pottery town, we will go walking again with Walk Japan. Here we go!
 
-![](https://images.kenchinpurcell.com/j26-race-across-the-pacific-02.jpg "Don’t Touch My Pillow")
+[![](https://images.kenchinpurcell.com/j26-race-across-the-pacific-02.jpg "Don’t Touch My Pillow")](/2026/09/16/e26-1-a-pillow-mystery/)
 
-I was in a window cube and Michele was next to me on the aisle. Michele protected my cube, nobody stole my pillow.
+I was in a window cube and Michele was next to me on the aisle. Michele protected my cube, nobody [stole my pillow](/2026/09/16/e26-1-a-pillow-mystery/).
 
 The first anchor of this trip is Chichibu Matsuri, a two day festival on December 2nd and 3rd that is evidently a popular big deal. There is a widely played taiko song called “Yatai” that the taiko group Kodo adapted for stage from the Chichibu matsuri, so this festival will be a kind of pilgrimage for us. 
 

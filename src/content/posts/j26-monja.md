@@ -27,7 +27,7 @@ Unfortunately the insect tribute was inside a building that wasn’t open yet. T
 
 ![](https://images.kenchinpurcell.com/j26-monja-03.jpg)
 
-We met Paul and Michiko at Sendagaya and killed some time in a coffee shop while waiting for the rain to stop. Michele and I were at a table for two but when Paul and Michiko showed up the folks around us all encouraged us to squeeze in, don't mind us encroaching. Then a couple at a larger table offered to exchange with us, which we did. Those coffee shop patrons were polite! 
+We met Paul and Michiko at Sendagaya and spent some time in a coffee shop waiting for the rain to stop. Michele and I were at a table for two but when Paul and Michiko showed up the folks around us all encouraged us to squeeze in, don't mind us encroaching. Then a couple at a larger table offered to exchange with us, which we did. Those coffee shop patrons were polite! 
 
 We walked over to the lovely and well-tended Shinjuku Gyoen garden. We were too late for the annual chrysanthemum display but the regular gardens looked splendid, even in late fall. There were splashes of red and yellow leaves.
 
@@ -51,11 +51,11 @@ These fun folk were in the lobby:
 
 ![](https://images.kenchinpurcell.com/j26-monja-p-2-01.jpg)
 
-The program consisted of three shamisen players in the first part and then a big pageant celebrating rice planting. It was a semi-professional production, but the third shamisen player was very talented. There were definitely friends and family in the audience for the pageant. No photos were allowed during the performance but here are some photos afterwards. You can see that there were a bunch of kids in the production.
+The program consisted of three shamisen players in the first part and then a big pageant celebrating rice planting. It was a semi-professional production, but the [third shamisen player](https://www.chikuzan.jp/) was very talented. There were definitely friends and family in the audience for the pageant. No photos were allowed during the performance but here are some photos afterwards. You can see that there were a bunch of kids in the production.
 
 ![](https://images.kenchinpurcell.com/j26-monja-p-2-02.jpg)
 
-And two shishi, one boy and one girl! The boy has the horn.
+This also gives you an idea of what a traditional Noh stage looks like. There were two shishi, one boy and one girl! The boy has the horn.
 
 ![](https://images.kenchinpurcell.com/j26-monja-p-2-03.jpg)
 

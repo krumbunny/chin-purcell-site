@@ -11,7 +11,7 @@ tags:
 description: ''
 ---
 
-We are staying at the Almont Hotel in Nippori, which is a fine business hotel that looks a bit larger in the photos. Our room actually has enough space to do a morning stretch and exercise, which is a nice luxury in Tokyo. I’m wondering though what the sumo connection is. The hotel restaurant specializes in chanko nabe, which is the stew that sumo rikishi (wrestlers) eat every day. Almont puts on a great breakfast spread, including a pot of delicious chanko nabe.
+We stayed at the Almont Hotel in Nippori, which is a fine business hotel that looks a bit larger in photos than in real life. Our room actually has enough space to do a morning stretch and exercise, which is a nice luxury in Tokyo. I’m wondering though what the sumo connection is. The hotel restaurant specializes in chanko nabe, which is the stew that sumo rikishi (wrestlers) eat every day. Almont puts on a great breakfast spread, including a pot of delicious chanko nabe.
 
 ![](https://images.kenchinpurcell.com/j26-monja-01.jpg)
 

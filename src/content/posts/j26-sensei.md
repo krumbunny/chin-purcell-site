@@ -2,7 +2,6 @@
 title: J26 Sensei
 date: 2026-12-01
 category:
-  - draft
   - travel
 heroImage: https://images.kenchinpurcell.com/j26-sensei-04.jpg
 heroImageAlt: Zori
@@ -16,13 +15,13 @@ Michele was going to skip having a lesson with her sensei on this trip, but Mich
 
 Paul and I went for a walk around Kichijoji while Michele and Michiko had their lesson. Michele was starting a traditional taiko piece (Edobayashi) and had prepared the first section, but sensei just kept on going through the whole piece. I think Michele was a little flustered.
 
-Paul and I met the wives at noon at the shrine Sensei uses for lessons in Asagaya. Ryoko, perhaps feeling slight FOMO, messaged us enthusiastically saying we should go to a Shabu-Shabu place up on the fifth floor near the train station. Sure enough, up on floor five was a restaurant with a couple of customers swishing slices of meat in broth. We sat down and all handed our menus to Michiko, since no English available. Michiko flipped the pages back and forth with a confused look on her face. The gaijin got out our translate apps and we couldn’t make heads or tails of it either. The waitress was also a bit cryptic. We think it was an all-you-can-eat two hour meal with an elaborate ordering process. In any event we jumped ship and went to a fusion spaghetti basement restaurant next door, which as usual in Tokyo was pretty good.
+We met the wives at noon at the shrine Sensei uses for lessons in Asagaya. Ryoko, perhaps feeling slight FOMO, messaged us from San Diego enthusiastically saying we should go to a Shabu-Shabu place up on the fifth floor near the train station. Sure enough, up on floor five was a restaurant with a couple of customers swishing slices of meat in broth. We sat down and all handed our menus to Michiko, since no English was available. Michiko flipped the pages back and forth with a confused look on her face. We gaijin got out our translate apps and we couldn’t make heads or tails of it either. The waitress was also a bit cryptic. We _think_ it was an all-you-can-eat two hour meal with an elaborate ordering process. In any event we jumped ship and went to a fusion spaghetti basement restaurant next door, which as usual in Tokyo was pretty good.
 
 The afternoon was Asakusa, mobbed as always.
 
 ![](https://images.kenchinpurcell.com/j26-sensei-01.jpg)
 
-Asakusa is partly a tourist trap but actually has many shops with unique Items, including hanten, obi, tabi and other clothing used by Michele’s folk group. There were also interesting food items on offer, including this butcher with a catchy name.
+Asakusa is partly a tourist trap but actually has many interesting shops with unique Items, including hanten, obi, tabi and other clothing used by Michele’s folk group. There were also interesting food items on offer, including this butcher with a catchy name.
 
 ![](https://images.kenchinpurcell.com/j26-sensei-02.jpg)
 
@@ -32,14 +31,14 @@ And this fresh squeezed apple juice machine.
 
 One of the ways you can tell if you are at a Buddhist temple and not a Shinto shrine is the giant zori sandals weaved for the Buddha.
 
-Askakusa was in full swing. We were hanging around, getting a little cold, until a fue concert later that afternoon.
-
-No photos at the fue performance but it featured two players, the first playing western pieces and accompanied by piano and the second playing more traditional Japanese pieces, wrapping up with a few songs together. It was a small space, maybe a hundred seats. You can see the various bamboo fue they used, each fue having a different tuning.
-
-We also got a brief lecture on Japanese philosophy from a monk in robes. He was very nice and noticed all the gaijin in the audience, so he spoke in English. He counted off four key distinctions of Japanese thought, but afterwards we could only remember two: not separation between subject and object, and minimal “I” (self) in the language.
-
 ![](https://images.kenchinpurcell.com/j26-sensei-04.jpg)
+
+Askakusa was in full swing. We were hanging out, getting a little cold in the brisk wind, until a fue concert later that afternoon.
 
 ![](https://images.kenchinpurcell.com/j26-sensei-05.jpg)
 
+No photos at the fue performance but it featured two players, the first playing western pieces and accompanied by piano and the second playing more traditional Japanese pieces, wrapping up with a few songs together. It was a small space, maybe a hundred seats. You can see the various bamboo fue they used, each fue having a different tuning.
+
 ![](https://images.kenchinpurcell.com/j26-sensei-06.jpg)
+
+We also got a brief lecture on Japanese philosophy from a monk in robes. He was very nice and noticed all the gaijin in the audience, so he spoke in English. He counted off four key distinctions of Japanese thought, but afterwards we could only remember two: not separation between subject and object, and minimal “I” (self) in the language.

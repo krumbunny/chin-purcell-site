@@ -1,6 +1,6 @@
 ---
 title: J26 Sensei
-date: 2026-12-01
+date: 2026-11-29T00:00:00Z
 category:
   - travel
 heroImage: https://images.kenchinpurcell.com/j26-sensei-04.jpg

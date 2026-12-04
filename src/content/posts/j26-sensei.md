@@ -25,7 +25,7 @@ The afternoon was Asakusa, mobbed as always.
 
 ![](https://images.kenchinpurcell.com/j26-sensei-01.jpg)
 
-Asakusa is partly a tourist trap but actually has many interesting shops with unique Items, including hanten, obi, tabi and other clothing used by Michele’s folk group. There are also interesting food items on offer, including this butcher with a catchy name.
+Asakusa has a lot of shops selling snacks and souvenirs, but it also has many interesting shops with unique Items, including hanten, obi, tabi and other clothing used by Michele’s folk group. There are also interesting food items on offer, including this butcher with a catchy name.
 
 ![](https://images.kenchinpurcell.com/j26-sensei-02.jpg)
 
@@ -33,16 +33,16 @@ And this fresh squeezed apple juice machine.
 
 ![](https://images.kenchinpurcell.com/j26-sensei-03.jpg)
 
-One of the ways you can tell if you are at a Buddhist temple and not a Shinto shrine is the giant zori sandals weaved for the Buddha.
+One of the ways you can tell if you are at a Buddhist temple (as opposed to a Shinto shrine) is if you see giant zori sandals weaved for the Buddha.
 
 ![](https://images.kenchinpurcell.com/j26-sensei-04.jpg)
 
-Askakusa was in full swing. We were hanging out, getting a little cold in the brisk wind, until a fue concert later that afternoon.
+Askakusa was in full swing with Japanese visitors, locals, gaijin tourists and groups of school kids in uniform. We were mostly just hanging out, getting a little cold in the brisk wind, until a fue (traditional flute) concert later that afternoon above a restaurant.
 
 ![](https://images.kenchinpurcell.com/j26-sensei-05.jpg)
 
-No photos allowed at the fue performance but it featured two players, the first playing western pieces and accompanied by piano and the second playing more traditional Japanese pieces, wrapping up with a few songs together. It was a small space, maybe a hundred seats. You can see the various bamboo fue they used, each fue having a different tuning.
+No photos allowed at the fue performance but it featured two players, the first playing western pieces and accompanied by piano and the second playing more traditional Japanese pieces, wrapping up with a few songs together. Back in the states I mostly hear fue played at a high pitch and loud to accompany taiko, so this concert of mellower music was a nice change of tune. It was a small space, maybe a hundred seats. You can see the various bamboo fue they used, each fue having a different tuning.
 
 ![](https://images.kenchinpurcell.com/j26-sensei-06.jpg)
 
-We also got a brief lecture on Japanese philosophy from a fellow dressed in a monk-ish kimono. He had noticed all the gaijin in the audience, so he gave us a short lesson in English. He counted off four key distinctions of Japanese thought, but afterwards we could only remember two: no separation between subject and object, and minimal “I” (self) in the language.
+We also got a brief lecture on Japanese philosophy from a fellow dressed in a tastefully muted kimono. He had noticed all the gaijin in the audience, so he gave us a short philosophy lesson in English. He counted off four key distinctions of Japanese thought, but afterwards we could only remember two: no separation between subject and object, and minimal “I” (self) in the language. I remember him counting the points off on his fingers, but I suspect he was ticking off fingers faster than he was introducing new concepts.

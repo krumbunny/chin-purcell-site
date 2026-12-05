@@ -43,7 +43,7 @@ We stopped for a different kind of treat, the traditional matcha and sweet in th
 
 Nearby was a bower of glass wind chimes.
 
-{% youtube “ https://youtu.be/cAq4Kz3weqE?si=AjC5-V8k3ALWUFzQ” %}
+{% youtube “https://youtu.be/cAq4Kz3weqE” %}
 
 We spied a couple having their wedding photos taken. Getting married at a Shinto shrine, wearing the traditional Shinto dress and kimono, still seems very popular. Lots of weddings at shrines, and funerals at Buddhist temples. 
 

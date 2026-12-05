@@ -41,6 +41,8 @@ We stopped for a different kind of treat, the traditional matcha and sweet in th
 
 Nearby was a pergola bower of glass wind chimes.
 
+{% youtube "cAq4Kz3weqE" %}
+
 We spied a couple having their wedding photos taken. Getting married at a Shinto shrine, wearing the traditional Shinto dress and kimono, still seems very popular. Lots of weddings at shrines, and funerals at Buddhist temples. 
 
 ![](https://images.kenchinpurcell.com/j26-kinen-04.jpg)

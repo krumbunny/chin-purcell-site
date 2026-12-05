@@ -23,15 +23,15 @@ We headed over to the local Matsuya, a chain where you order your meal from a ki
 
 Soup, rice, pickles, salmon, maybe some soft tofu, tea. 750¥ ($5). Tastes good too! Such a deal.
 
-Kichijoji is on the Chuo line, a very busy set of tracks that heads directly west from Tokyo central with a train every few minutes. We headed further west and got off at Tachikawa, the site of a large park that used to be a military airfield. Tachikawa Airfield was built to defend Tokyo and then became an American military base after World War II. In 1977 it was given back to the Japanese government, and Showa Kinen Koen (Showa Park) was opened in 1983. The park features lots of grand promenades and showy elements.
+Kichijoji is on the Chuo line, a very busy set of tracks that heads directly west from central Tokyo with a train every few minutes. We headed further west and got off at Tachikawa, the site of a large park that used to be a military airfield. Tachikawa Airfield was built in the 1920s to defend Tokyo and then became an American military base after World War II. In 1977 it was given back to the Japanese government, and Showa Kinen Koen (Showa Park) was opened in 1983. The park features lots of grand promenades and showy elements.
 
 ![](https://images.kenchinpurcell.com/j26-kinen-08.jpg)
 
-It’s a popular place to walk your dog, or in this case four very fluffy poodles.
+It’s a popular place to walk your dog, or in this case four very fluffy poodles. I doubt these dogs needed jackets on this warmish November day, but dressing your dog up seems popular here.
 
 ![](https://images.kenchinpurcell.com/j26-kinen-02.jpg)
 
-In case your puppy gets hungry the cafe has treats for them too, including chicken pizza, sweet potato bread and basque cheesecake.
+In case your puppy gets hungry the park cafe has treats for them too, including chicken pizza, sweet potato bread and basque cheesecake.
 
 ![](https://images.kenchinpurcell.com/j26-kinen-01.jpg)
 
@@ -43,11 +43,11 @@ Nearby was a pergola bower of glass wind chimes.
 
 {% youtube "cAq4Kz3weqE" %}
 
-We spied a couple having their wedding photos taken. Getting married at a Shinto shrine, wearing the traditional Shinto dress and kimono, still seems very popular. Lots of weddings at shrines, and funerals at Buddhist temples. 
+We spied a couple having their wedding photos taken. Getting married at a Shinto shrine and wearing traditional Shinto dress and kimono still seems popular. Lots of weddings at Shinto shrines, and funerals at Buddhist temples, just use the religion of best fit for the occasion.
 
 ![](https://images.kenchinpurcell.com/j26-kinen-04.jpg)
 
-There was an interesting bonsai collection, with the usual impressive junipers, cedars and other native trees and also a set of very small bonsai.
+There was an interesting bonsai collection, with the usual impressive old junipers, cedars and other native trees and also a set of very small bonsai.
 
 ![](https://images.kenchinpurcell.com/j26-kinen-05.jpg)
 

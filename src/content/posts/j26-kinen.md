@@ -11,8 +11,6 @@ tags:
 description: ''
 ---
 
-— Ken
-
 Kichijoji Is a busy shopping area, kind of a first-ring suburb of central Tokyo with a built up area around the train station. There’s probably several dozen similar small cities scattered around the Kanto plain. There are a couple of places open early for an easy breakfast, so instead of the hotel buffet we headed out first thing. Across the street from the hotel was this corner.
 
 ![](https://images.kenchinpurcell.com/j26-kinen-10.jpg)
@@ -42,8 +40,6 @@ We stopped for a different kind of treat, the traditional matcha and sweet in th
 ![](https://images.kenchinpurcell.com/j26-kinen-03.jpg)
 
 Nearby was a pergola bower of glass wind chimes.
-
-{% youtube “https://youtu.be/cAq4Kz3weqE” %}
 
 We spied a couple having their wedding photos taken. Getting married at a Shinto shrine, wearing the traditional Shinto dress and kimono, still seems very popular. Lots of weddings at shrines, and funerals at Buddhist temples. 
 

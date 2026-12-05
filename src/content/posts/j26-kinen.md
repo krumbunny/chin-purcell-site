@@ -41,7 +41,7 @@ We stopped for a different kind of treat, the traditional matcha and sweet in th
 
 ![](https://images.kenchinpurcell.com/j26-kinen-03.jpg)
 
-Nearby was a bower of glass wind chimes.
+Nearby was a pergola bower of glass wind chimes.
 
 {% youtube “https://youtu.be/cAq4Kz3weqE” %}
 

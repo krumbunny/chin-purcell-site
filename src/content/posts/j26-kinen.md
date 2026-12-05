@@ -1,8 +1,7 @@
 ---
-title: J26 kinen
-date: 2026-12-04
+title: J26 Showa Kinen Park
+date: 2026-11-30T00:00:00Z
 category:
-  - draft
   - travel
 heroImage: https://images.kenchinpurcell.com/j26-kinen-08.jpg
 heroImageAlt: ''
@@ -41,6 +40,10 @@ In case your puppy gets hungry the cafe has treats for them too, including chick
 We stopped for a different kind of treat, the traditional matcha and sweet in the formal Japanese garden. It was a serene setting, with lovely framed views from the tea house out onto the pond and garden.
 
 ![](https://images.kenchinpurcell.com/j26-kinen-03.jpg)
+
+Nearby was a bower of glass wind chimes.
+
+{% youtube “ https://youtu.be/cAq4Kz3weqE?si=AjC5-V8k3ALWUFzQ” %}
 
 We spied a couple having their wedding photos taken. Getting married at a Shinto shrine, wearing the traditional Shinto dress and kimono, still seems very popular. Lots of weddings at shrines, and funerals at Buddhist temples. 
 

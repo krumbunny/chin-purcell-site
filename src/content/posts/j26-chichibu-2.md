@@ -1,8 +1,12 @@
 ---
-title: "J26 Chichibu"
+title: J26 Chichibu extra
 date: 2026-12-06
 category:
   - draft
+heroImage: ''
+heroImageAlt: ''
+tags: []
+description: ''
 ---
 
 ![](https://images.kenchinpurcell.com/j26-chichibu-2-01.jpg)

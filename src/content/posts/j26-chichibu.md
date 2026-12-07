@@ -16,15 +16,15 @@ Now begins a three day adventure centered around the annual winter festival at C
 
 ![](https://images.kenchinpurcell.com/j26-chichibu-01.jpg)
 
-You’re probably getting tired of photos of fish meal sets, but it just seems like a modern marvel that you can buy this tasty breakfast for about $5, tax and tea included, no tip needed. 
+You are probably getting tired of photos of fish meal sets, but it seems like a modern marvel to me that you can buy this tasty breakfast for about $5, tax and tea included, no tip needed. 
 
 ![](https://images.kenchinpurcell.com/j26-chichibu-02.jpg)
 
-Anyway, we caught a train to the very western edge of the Kanto plain, where the sprawl of greater Tokyo meets the surrounding mountains. Our hotel for the next three nights was in Hanno, right on the train line leading up to Chichibu. We reserved this hotel about a year ago. Hotel Heritage Hanno was in full Christmas mode.
+Anyway, enough food. We caught a train to the very western edge of the Kanto plain, where the sprawl of greater Tokyo meets the surrounding mountains. Our hotel for the next three nights was in Hanno, right on the train line leading up to Chichibu. We reserved this hotel about a year ago. Hotel Heritage Hanno was in full Christmas mode.
 
 ![](https://images.kenchinpurcell.com/j26-chichibu-03.jpg)
 
-So why not stay in Chichibu you might ask? You would think that booking a year ahead of time would be enough. Michiko claims however that it is just about impossible to get a room in town on Dec 2nd and 3rd, and if it is impossible for Michiko then it’s doubly impossible for those of us who can’t navigate a website in Japanese. The long time visitors, festival crew, VIP’s and other insiders buy up what few hotels there are in Chichibu itself. Hanno is more or less the next train stop away that has places to stay.
+So why not stay in Chichibu you might ask? You would _think_ that booking a year ahead of time would be enough. Michiko claims however that it is about impossible to get a room in town on Dec 2nd and 3rd, and if it is impossible for Michiko then it’s doubly impossible for those of us who can’t navigate a website in Japanese. The long time visitors, festival crew, VIPs and other insiders reserve the few hotels there are in Chichibu itself. Hanno is more or less the next train stop away that has places to stay.
 
 There are two kinds of trains on the Seibu line up the valley from Hanno. One is a regular local train and the other is this vibrantly designed express train.
 
@@ -34,7 +34,7 @@ On this day before the festival, a Monday, the express train was largely empty. 
 
 ![](https://images.kenchinpurcell.com/j26-chichibu-05.jpg)
 
-The goddess of the shrine resides at the main shrine building for most of the year, but at matsuri she travels around Chichibu in this portable shrine, a mikoshi. Here is the mikoshi getting ready.
+The goddess of the shrine, Myōken, is actually a Buddhist bodhisattva, or minor deity. The fact she resides in a Shinto shrine points to the complexity of Japanese religion, where Buddhist and Shinto traditions are intertwined. Myōken is in the main shrine for most of the year, but at matsuri she travels around Chichibu in this portable shrine, a mikoshi. Here is the mikoshi getting ready.
 
 ![](https://images.kenchinpurcell.com/j26-chichibu-2-01.jpg)
 

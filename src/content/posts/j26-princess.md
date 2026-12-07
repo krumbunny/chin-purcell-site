@@ -12,7 +12,7 @@ tags:
 description: ''
 ---
 
-There is a story behind Chichibu Matsuri. There are three main players. First is Myōken, a minor deity who lives at Chichibu Shrine (the main shrine with the silk cocoon offerings). Second is an attractive dragon deity up on Mt. Bukō, that big chunk of limestone that looms over Chichibu. What drives the story is that Myōken is in love with Mr. Dragon and is determined to have a tryst. The problem is that Mr. Dragon is married, _there’s a Mrs. Dragon_. Mrs. Dragon lives down the street at Suwa Shrine, which is a small shrine off of the main drag.
+There is a story behind Chichibu Matsuri; there are three main players. First is Myōken, a minor deity who lives at Chichibu Shrine (the main shrine with the silk cocoon offerings). Second is an attractive dragon deity up on Mt. Bukō, that big chunk of limestone that looms over Chichibu. What drives the story is that Myōken is in love with Mr. Dragon and is determined to have a tryst. The problem is that Mr. Dragon is married, _there’s a Mrs. Dragon_. Mrs. Dragon lives down the street at Suwa Shrine, which is a small shrine off of the main drag.
 
 On December 2nd Myōken goes down the street to the Suwa Shrine as asks Mrs. Dragon for permission for a one night stand with Mr. Dragon. The tryst location is a stone turtle near the train station. Negotiations are delicate.
 

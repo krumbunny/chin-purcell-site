@@ -1,18 +1,44 @@
 ---
-title: "J26 princess"
-date: 2026-12-07
+title: J26 Myoken Negotiates
+date: 2026-12-02T13:00:00Z
 category:
   - draft
+  - travel
+heroImage: https://images.kenchinpurcell.com/j26-princess-02.jpg
+heroImageAlt: ''
+tags:
+  - japan
+  - japan26
+  - matsuri
+description: ''
 ---
+
+There is a story behind Chichibu Matsuri. There are three main players. First is Myōken, who lives at Chichibu Shrine (the main shrine with the silk cocoon offerings). Second is an attractive dragon deity up on Mt. Bukō, that big chunk of limestone that looms over Chichibu. What drives the story is that Myōken is in love with Mr. Dragon and is determined to have a tryst. The problem is that Mr. Dragon is married, _there’s a Mrs. Dragon_. Mrs. Dragon lives down the street at Suwa Shrine, which is a small shrine off of the main drag.
+
+On December 2nd Myōken goes down the street to the Suwa Shrine as asks Mrs. Dragon for permission for a one night stand with Mr. Dragon. The meeting place is a stone turtle near the train station. Negotiations are delicate. So that is the setup.
 
 ![](https://images.kenchinpurcell.com/j26-princess-01.jpg)
 
+The six yatai are all elaborately decorated. They are made out of wood, with wood wheels and no way to steer. There are two long thick ropes to pull the yatai forward and there are a group of guys in the back who forcefully shove the rear of the float sideways as needed to slightly adjust where it’s headed. The yatai start cruising the main drag at around noon. There’s several guys in the front who yell a lot and there’s always some guys on the roof enjoying the view. 
+
 ![](https://images.kenchinpurcell.com/j26-princess-02.jpg)
+
+During the day it is pretty casual. Groups of school kids take a try at pulling the float.
 
 ![](https://images.kenchinpurcell.com/j26-princess-03.jpg)
 
+There is a group of drummers inside each float playing a particular taiko song over and over. It’s a very catchy beat, with a strong shime (the snare drum of taiko) rhythm that has a slight swing, along with a powerful chu (bass kick) part and fue (flute). Years ago the professional taiko troupe Kodo adapted the Chichibu Matsuri song for stage and called it Yatai. Other taiko groups took inspiration from that version, and now Yatai has become a staple piece for many American taiko groups. Here we were though at the source. I like the stage version of Yatai well enough, but it was really cool to see the original as part of a whole festival, as the motor in a way for the yatai. It’s very effective as an inspirational beat for both crew and spectators. I was tapping my foot the whole time.
+
+As the floats go up and down the main drag the fall silent near the small Suwa shrine, because they don’t want to disturb Myōken as she negotiates with Mrs. Dragon. The spirit of the festival is definitely on Myōken’s side, it is pro one-night stand (for the gods at least).
+
+One of the floats has the ability to become a stage, Transformer style. Here it is at it’s home base serving as a kabuki stage. There were two acts, act one was the kids and act two were the adults. Here are the kids.
+
 ![](https://images.kenchinpurcell.com/j26-princess-04.jpg)
 
+There were food stalls everywhere. Michele and I stopped to get some fried little fish. They looked like smelt possibly.
+
 ![](https://images.kenchinpurcell.com/j26-princess-05.jpg)
+
+There are four smaller floats (one of which is the kabuki stage) and two larger floats. The larger floats used to be even taller, they are the ones that used to have the hoops of flowers in a tower. Here is a larger float coming down the street.
 
 ![](https://images.kenchinpurcell.com/j26-princess-06.jpg)

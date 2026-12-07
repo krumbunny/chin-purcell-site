@@ -1,5 +1,5 @@
 ---
-title: j26 happoen
+title: J26 Happo-en
 date: 2026-11-30T00:00:00Z
 category:
   - travel

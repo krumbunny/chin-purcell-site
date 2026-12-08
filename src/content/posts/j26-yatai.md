@@ -4,7 +4,7 @@ date: 2026-12-02T18:00:00Z
 category:
   - draft
   - travel
-heroImage: ''
+heroImage: https://images.kenchinpurcell.com/j26-yatai-03.jpg
 heroImageAlt: ''
 tags:
   - japan
@@ -13,7 +13,7 @@ tags:
 description: ''
 ---
 
-Chichibu isn’t just a _matsuri_, it is a _yomatsuri_, meaning night festival. At around sundown the yatai are parked and then adorned with lanterns. Sundown is also when the crowds show up. Here are photos from the first night, when there were less people and it was easier to see the floats close up.
+Chichibu isn’t just a _matsuri_, it’s a _yomatsuri_, meaning night festival. At around sundown the yatai are parked and then adorned with lanterns. Sundown is also when the crowds show up. Here are photos from the first night, when there were less people and it was easier to see the floats close up.
 
 ![](https://images.kenchinpurcell.com/j26-yatai-02.jpg)
 
@@ -25,7 +25,7 @@ And here are the men in the front. They spend all evening yelling.
 
 ![](https://images.kenchinpurcell.com/j26-yatai-04.jpg)
 
-Here is a crew using the levers to jack up the float so they can balance it on a spindle and turn it.
+This is a crew using the levers to jack up the float so they can balance it on a spindle and turn it.
 
 ![](https://images.kenchinpurcell.com/j26-yatai-05.jpg)
 

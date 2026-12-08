@@ -34,7 +34,7 @@ One of the floats has the ability to become a stage, Transformer style. Here it 
 
 ![](https://images.kenchinpurcell.com/j26-princess-04.jpg)
 
-There were food stalls everywhere. Michele and I stopped to get some fried little fish. I think they were smelt.
+There were food stalls everywhere. Michele and I stopped to get some fried little fish. I think they were smelt. There are two kinds of stands at these festivals for the most part, Standard Issue (SI) and Local Establishment (LE). The SI stands serve similar food, often with similar equipment and signage, and there is one of each kind of about every block. In the SI category you have chicken karaage, grilled squid, takoyaki, donut hole sized little buns, chocolate bananas, fish on a stick, yakisoba, okonomiyake and so on. The LE places are often a simple table in front of a restaurant, and I think they’re more interesting. They will have a stew, or amazake (slightly fermented rice drink) or other interesting items.  
 
 ![](https://images.kenchinpurcell.com/j26-princess-05.jpg)
 

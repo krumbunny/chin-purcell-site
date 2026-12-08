@@ -2,7 +2,6 @@
 title: J26 Yomatsuri
 date: 2026-12-02T18:00:00Z
 category:
-  - draft
   - travel
 heroImage: https://images.kenchinpurcell.com/j26-yatai-03.jpg
 heroImageAlt: ''

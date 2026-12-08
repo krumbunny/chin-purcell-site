@@ -45,3 +45,7 @@ There were food stalls everywhere. Michele and I stopped to get some fried littl
 There are four smaller floats (one of which is the kabuki stage) and two larger floats. The larger floats used to be even taller, they are the ones like the yatai in the museum that used to have the hoops of flowers in a tower. Here is a larger float coming down the street.
 
 ![](https://images.kenchinpurcell.com/j26-princess-06.jpg)
+
+Inside the shrine grounds there is a stage where traditional Kagura is performed. Kagura is song, music and dance to honor the gods of the shrine, the Kami. Shishi is a kind of Kagura, and you might see Shishi on stage at some point in a festival like this. We did watch long enough to see a particular character who has a special hammer, who seems to be a friend of Shishi’s, but we never did see Shishi.
+
+![](https://images.kenchinpurcell.com/j26-yatai-01.jpg)

@@ -18,7 +18,7 @@ On December 2nd Myōken goes down the street to the Suwa Shrine and asks Mrs. Dr
 
 ![](https://images.kenchinpurcell.com/j26-princess-01.jpg)
 
-So that is the setup for the festival. To celebrate this yearly hookup we have the yatai floats promenade around Chichibu, playing music and putting on small performances. The six yatai are all elaborately decorated. They are made out of wood, with wood wheels and no way to steer. There are two long thick ropes to pull the yatai forward and there are a group of guys in the back who forcefully shove the rear of the float sideways as needed to slightly adjust where it’s headed. The yatai start cruising the main drag at around noon. There’s several guys in the front who yell a lot and there’s always some guys on the roof enjoying the view. 
+So that is the setup for the festival. To celebrate this yearly hookup the yatai floats promenade around Chichibu, playing music and putting on small performances. The six yatai are all elaborately decorated. They are made out of wood, with wood wheels and no way to steer. There are two long thick ropes to pull the yatai forward and there are a group of guys in the back who forcefully shove the rear of the float sideways as needed to slightly adjust where it’s headed. The yatai start cruising the main drag at around noon. There’s several guys in the front who yell a lot and there’s always some guys on the roof enjoying the view. 
 
 ![](https://images.kenchinpurcell.com/j26-princess-02.jpg)
 

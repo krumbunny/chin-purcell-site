@@ -42,7 +42,7 @@ The festival itself features six large wheeled wooden floats, called yatai. Yata
 
 On this day there was a representative from each district present at a Shinto ceremony. A soft harmonica sound floated out of the shrine, with only a few visitors on the grounds. The calm before the storm.
 
-{% youtube AuiRJQEBd3o %}
+{% youtube vwraYjr6a4A %}
 
 There were a variety of offerings outside the shrine, mostly sake but also rice and two large sacks of silk cocoons. Chichibu used to be a major silk production center. 
 

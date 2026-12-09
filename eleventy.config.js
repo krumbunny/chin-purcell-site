@@ -97,6 +97,22 @@ module.exports = function (eleventyConfig) {
     return `<iframe class="video-embed${vertical ? " video-embed--vertical" : ""}" src="https://www.youtube-nocookie.com/embed/${id}" title="${label}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
   });
 
+  // Tidy {% youtube %} tags before Nunjucks parses them, so tags typed on a
+  // phone don't break the build: smart quotes become straight quotes, stray
+  // spaces inside quotes are trimmed, and a bare ID/URL gets quoted.
+  eleventyConfig.addPreprocessor("youtube-tags", "md", (data, content) =>
+    content.replace(/\{%-?\s*youtube\s+([\s\S]*?)\s*-?%\}/g, (_, rawArgs) => {
+      const args = rawArgs.replace(/[“”„‟″]/g, '"');
+      const quoted = [...args.matchAll(/"\s*([^"]*?)\s*"/g)].map((m) => m[1]);
+      const [src, ...rest] = quoted.length
+        ? quoted
+        : args.split(/[\s,]+/).filter(Boolean);
+      const title = quoted.length ? quoted[1] : rest.join(" ");
+      const q = (s) => `"${s.replace(/"/g, "")}"`;
+      return `{% youtube ${q(src)}${title ? `, ${q(title)}` : ""} %}`;
+    }),
+  );
+
   // {{ content | feedVideos }} -> swaps YouTube embeds for a thumbnail that
   // links to the video. Feed readers like Feedly strip the Referer header
   // from iframes, which YouTube rejects with "Error 153".

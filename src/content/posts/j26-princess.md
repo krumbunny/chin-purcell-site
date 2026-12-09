@@ -30,7 +30,7 @@ There is a group of drummers inside each float playing a particular taiko song o
 
 When the yatai needs to make a sharp turn they lever one end up and tuck a spindle under the center of the float, then spin it around. Here’s a video showing the process, and you can also hear the catchy shime playing (the chu is for when they start moving).
 
-{% youtube JTPXdK86Mo %}
+{% youtube 5C35-IJ713E %}
 
 As the floats go up and down the main drag on the first day of the festival they fall silent near the small Suwa shrine, because they don’t want to disturb Myōken as she negotiates with Mrs. Dragon. The spirit of the festival is definitely on Myōken’s side, it is pro one-night stand (for the gods at least).
 

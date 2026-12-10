@@ -1,54 +1,90 @@
 ---
-title: J26 big day
+title: J26 Meet at the Turtle
 date: 2026-12-08
 category:
   - draft
-heroImage: ''
+  - travel
+heroImage: https://images.kenchinpurcell.com/j26-big-day-03.jpg
 heroImageAlt: ''
-tags: []
+tags:
+  - japan
+  - japan26
+  - matsuri
 description: ''
 ---
 
-Day one of Chichibu Matsuri is really just a warmup for day two. On day two the major crowds show up annd all the vendors and yatai are in full swing. 
+Day one of Chichibu Matsuri is really just a warmup for day two. On day two the major crowds show up and all of the vendors and yatai are in full swing. 
 
-In terms of the backstory, day one was quiet negotiations with Mrs. Dragon. Day two however ends in a big party as the mikoshi portable shrine (with Myōken inside?) travels from the shrine to the stone turtle to meet hunky Mr. Dragon. The yatai all follow her over to the plaza next to the turtle, and it all winds up with a big fireworks display. Myōken gets her guy, at least for one night.
+We were able to book express train tickets up to Chichibu that morning, on the train with the stylish mustard colored seats, but coming back was sold out. The Seibu line does a good job though of running enough regular trains to get everyone home, so we didn’t have worries over getting stranded at the station that evening.
+
+In terms of the festival back story you may remember that day one was quiet negotiations between Myōken and Mrs. Dragon over at Suwa shrine. Day two is a big party celebrating the annual get together of Mr. Dragon and Myōken. As evening falls the mikoshi (with Myōken inside?) travels from Chichibu shrine across town to the stone turtle to meet Mr. Dragon. The yatai all follow her over to the plaza in front of the turtle, and it all winds up with a big fireworks display. Myōken gets her guy, at least for one night.
 
 There were groups of drummers playing the festival song, including this group playing just as we arrived in the morning at the train station.
 
 ![](https://images.kenchinpurcell.com/j26-big-day-01.jpg)
 
-The groups are at different levels, and they seem to be actively developing younger players, which is great to see. The weak side for this group had some crib notes pasted to the chu drum.
+Michele and Michiko agreed that the level of playing was high, even for this student level group. This is what is going on inside each float; you have at least a couple of shime and a chu drum, with players taking turns but keeping the beat continuous.
+
+{% youtube “https://youtu.be/Vz00B0Otmxg” “Yatai Drummers” %}
+
+The left side chu drum on this stage was played by a teacher, and you can see by the cheat sheet pasted to the top that the right side chu is for a student.
 
 ![](https://images.kenchinpurcell.com/j26-big-day-02.jpg)
 
-The stone turtle has it’s own little shrine. The turtle overlooks a plaza where the yatai will assemble later in the evening. If we could watch the assembly we would have, but it was all VIP seating.
+Over by the plaza the stone turtle awaits the evening festivities. I guess this is also the turtle’s big day.
 
 ![](https://images.kenchinpurcell.com/j26-big-day-03.jpg)
 
-The entrance to the plaza is marked by sacred sakaki trees up on poles.
+The entrance to the plaza, where the mikoshi and yatai come in after their procession from the shrine, is marked by these poles and with branches of the sacred sakaki tree at the top. Note that there is a small hill as the street comes up to the plaza.
 
 ![](https://images.kenchinpurcell.com/j26-big-day-04.jpg)
 
-Like all other festivals, Chichibu has a part where men get to be strong and do slightly dangerous things. For Chichibu it is pushing and pulling those giant yatai up this short but very steep slope to get to the plaza. I would say the pitch is over 20%. You can see the VIP spectator viewing spots being setup here to watch the feats of strength.
+I’ve noted before that most Japanese matsuri feature feats of strength or bravery. For Chichibu matsuri the big moment is getting the yatai up that hill. It doesn’t look that bad from up on top, but if you walk down the street you will see…
 
 ![](https://images.kenchinpurcell.com/j26-big-day-05.jpg)
 
-Back at the shrine the yatai gather.
+… that it is a steep slope! A “kicker” as cyclists would say. I would estimate the incline as at least 20% near the top. It would have been great to witness the struggle of trying to pull and push these huge wooden carts up this slope, but as you can see it is a narrow street and space is limited. Pretty much it is only VIPs around the plaza and within view of the “slope of doom”, as I began calling it. Some of the nearby buildings were selling viewing spots, but we didn’t take the bait.
+
+Just imagine getting the tall yatai up that slope.
 
 ![](https://images.kenchinpurcell.com/j26-big-day-06.jpg)
 
-Here is a big one and the kabuki stage one jostling with the crowd for position in the afternoon. They opened up the kabuki stage, which we were excited about until we figured out it was just a repeat of the previous day’s play, which I guess was the dress rehearsal. 
+This video captures the full process of turning the yatai at a street corner.
+
+{% youtube “https://youtu.be/5C35-IJ713E” “Turning a Yatai” %}
+
+Around noon on day two the floats start assembling at the shrine. Here you can see the tall float making its entrance onto the grounds.
+
+{% youtube “https://youtu.be/BIazFO-wT0Q” “Entering the Shrine” %}
+
+For a while it was just the two yatai at the shrine, a tall one and the one that transforms into a kabuki stage.
 
 ![](https://images.kenchinpurcell.com/j26-big-day-07.jpg)
 
-After performing at the shrine the kabuki actors walked down to the other end of the main drag, where there was a small stage in a parking lot. We also waited there for a while, hoping for more kabuki, but instead we got a ten year old vamping for about twenty minutes. Michele and I never did get to see the adults perform, bad timing.
+After the kabuki performance at the shrine some of the actors walked downtown the main street. That’s a man in the red kimono, per tradition.
 
 ![](https://images.kenchinpurcell.com/j26-big-day-08.jpg)
 
-Like a lot of the crowd we fell in behind a float and just strolled the main route. The yatai eventually settled around the shrine, and then the important procession of the mikoshi led the way from the shrine to the turtle. 
+As night fell the lights came out again and we enjoyed strolling along behind the yatai.
 
 ![](https://images.kenchinpurcell.com/j26-big-day-09.jpg)
 
-Along the way this little girl played taiko on the grandpa’s head.
+We fell in behind a granddaughter on grandpa’s shoulders. The girl looked like she might be part of the next generation of yatai drummers.
 
-YouTube
+{% youtube “https://youtu.be/DeDnMW2w-8M” “Grandpa is a Taiko” %}
+
+We wound up at a corner combini parking lot, which was a good place to see the procession from the shrine to the turtle. First came sakaki trees.
+
+![](https://images.kenchinpurcell.com/turtle-01.jpg "Sakaki")
+
+Then came the mikoshi, the portable shrine.
+
+![](https://images.kenchinpurcell.com/turtle-02.jpg)
+
+At this point though we started to get a little concerned that we might get trapped in the parking lot. Police had the corner cleared, and it was possible that we might be there for a few hours while the yatai came by and made their turn. We saw an opportunity after the mikoshi and got in the wake of the procession.
+
+I asked Michiko earlier what was her favorite part of the festival, and she said _All of It!._ Michiko and Paul were definitely in it until the last float passed by, but Michele and I started running out of steam. It was day three of the matsuri for us and we had seen a lot of yatai, heard a lot of drumming and eaten a lot of Japanese food on a stick.
+
+Paul and Michiko got a spot on the last accessible stretch before the Slope of Doom and watched to the end, with the fireworks. Meanwhile Michele and I headed back to the train station and caught an early ride back to the hotel. Michiko, Michele, Myōken, everyone was happy.
+
+![](https://images.kenchinpurcell.com/turtle-03.jpg)

@@ -2,7 +2,6 @@
 title: J26 Meet at the Turtle
 date: 2026-12-08
 category:
-  - draft
   - travel
 heroImage: https://images.kenchinpurcell.com/j26-big-day-03.jpg
 heroImageAlt: ''
@@ -13,7 +12,7 @@ tags:
 description: ''
 ---
 
-Day one of Chichibu Matsuri is really just a warmup for day two. On day two the major crowds show up and all of the vendors and yatai are in full swing. 
+Day one of Chichibu Matsuri is really just a warmup. On day two the major crowds show up and all of the vendors and yatai are in full swing. 
 
 We were able to book express train tickets up to Chichibu that morning, on the train with the stylish mustard colored seats, but coming back was sold out. The Seibu line does a good job though of running enough regular trains to get everyone home, so we didn’t have worries over getting stranded at the station that evening.
 
@@ -35,11 +34,11 @@ Over by the plaza the stone turtle awaits the evening festivities. I guess this 
 
 ![](https://images.kenchinpurcell.com/j26-big-day-03.jpg)
 
-The entrance to the plaza, where the mikoshi and yatai come in after their procession from the shrine, is marked by these poles and with branches of the sacred sakaki tree at the top. Note that there is a small hill as the street comes up to the plaza.
+The entrance to the plaza, where the mikoshi and yatai come in after their procession from the shrine, is marked by these poles with branches of the sacred sakaki tree at the top. Note that there is a small hill as the street comes up to the plaza.
 
 ![](https://images.kenchinpurcell.com/j26-big-day-04.jpg)
 
-I’ve noted before that most Japanese matsuri feature feats of strength or bravery. For Chichibu matsuri the big moment is getting the yatai up that hill. It doesn’t look that bad from up on top, but if you walk down the street you will see…
+I’ve noted before that most Japanese matsuri feature feats of strength or bravery. For Chichibu matsuri the big moment is getting the yatai up that hill. It doesn’t look that bad from up on top, but if you walk down the street and look back you will see…
 
 ![](https://images.kenchinpurcell.com/j26-big-day-05.jpg)
 

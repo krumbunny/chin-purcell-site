@@ -1,6 +1,6 @@
 ---
 title: J26 Meet at the Turtle
-date: 2026-12-08
+date: 2026-12-03T00:00:00Z
 category:
   - travel
 heroImage: https://images.kenchinpurcell.com/j26-big-day-03.jpg
@@ -16,7 +16,7 @@ Day one of Chichibu Matsuri is really just a warmup. On day two the major crowds
 
 We were able to book express train tickets up to Chichibu that morning, on the train with the stylish mustard colored seats, but coming back was sold out. The Seibu line does a good job though of running enough regular trains to get everyone home, so we didn’t have worries over getting stranded at the station that evening.
 
-In terms of the festival back story you may remember that day one was quiet negotiations between Myōken and Mrs. Dragon over at Suwa shrine. Day two is a big party celebrating the annual get together of Mr. Dragon and Myōken. As evening falls the mikoshi (with Myōken inside?) travels from Chichibu shrine across town to the stone turtle to meet Mr. Dragon. The yatai all follow her over to the plaza in front of the turtle, and it all winds up with a big fireworks display. Myōken gets her guy, at least for one night.
+In terms of the festival back story you may remember that day one was quiet negotiations between Myōken and Mrs. Dragon over at Suwa shrine. Day two is a big party celebrating the annual get together of Mr. Dragon and Myōken. As evening falls the mikoshi (with Myōken inside?) travels from Chichibu shrine across town to the stone turtle to meet Mr. Dragon. The yatai follow her over to the plaza in front of the turtle, and it all winds up with a big fireworks display. Myōken gets her guy, at least for one night.
 
 There were groups of drummers playing the festival song, including this group playing just as we arrived in the morning at the train station.
 

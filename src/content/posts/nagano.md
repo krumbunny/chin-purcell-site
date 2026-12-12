@@ -17,7 +17,7 @@ The Shinkansen was full, only middle seats were left. It still impresses me how 
 
 The [curry place](https://maps.app.goo.gl/kYWH9nJsZHH7EPWVA) we found for lunch in Nagano was friendly and funky.
 
-The next day we walked up Chuo-dori, a shopping street, to Zenkoji Temple. There was a small park with monuments to the Olympics along the way. When the Olympics were here it must have taken over the city, because Nagano isn’t that big, about 350,000 people. It definitely felt like we were in the mountains now, the air was brisk and you could see snow on nearby peaks. On the shopping street we saw this bicycle cafe decorated with rebar.
+The next day we walked up Chuo-dori, a shopping street, to Zenkoji Temple. There was a small park with a monument to the Olympics along the way. When the Olympics were here it must have taken over the city, because Nagano isn’t that big, about 350,000 people. It definitely felt like we were in the mountains now, the air was brisk and you could see snow on nearby peaks. On the shopping street we saw this bicycle cafe decorated with rebar.
 
 ![](https://images.kenchinpurcell.com/nagano-02.jpg)
 
@@ -41,7 +41,7 @@ Here is Michele in her socks, walking the exterior balcony of the gate house. Th
 
 ![](https://images.kenchinpurcell.com/nagano-07.jpg)
 
-The most memorable experience at Zenkoji is in the basement of the main temple. Entering the sanctuary you remove your shoes and put them in a plastic bag that you then carry with your left hand. To the side of the altar area is the way down to a special experience, a vision of the afterlife. You line up and descend a steep staircase that leads below the main floor, with shoes in your left hand and your right hand free. At the bottom of the stairs is an unlit hallway, which you follow with your free hand on the right wall. The hallway turns a sharp corner and then it is completely dark. Like down in a cave dark, not a speck of light. 
+The most memorable experience at Zenkoji is in the basement of the main temple. Entering the sanctuary you remove your shoes and put them in a plastic bag that you then carry with your left hand. To the side of the altar is the way down to a special experience, a vision of the afterlife. You line up and descend a steep staircase that leads below the main floor, with shoes in your left hand and your right hand free. At the bottom of the stairs is an unlit hallway, which you follow with your free hand on the right wall. The hallway turns a sharp corner and then it is completely dark. Like down in a cave dark, not a speck of light. 
 
 The task is to follow the wall with your right hand as it winds below the altar. You shuffle along in the black, trying not to bump into the person ahead of you, as the wall intersects with occasional large wood pillars. You feel your way around the post the way you might circle a tree with your eyes closed, then the wall begins again and you stumble forward. The wall and posts were very smooth, the kind of smooth that a million hands make over time. After what seems like quite a ways your hand finds a metal handle. You are supposed to twist the handle like a key, and it makes a loud clunk. After the handle there’s another corner or two and then you emerge into a pool of light at the bottom of the stairs up.
 
@@ -53,11 +53,11 @@ Afterwards we went to this prayer wheel house, where we spun the prayer book whe
 
 ![](https://images.kenchinpurcell.com/nagano-2-01.jpg)
 
-The nearby Nagano Prefecture museum had an impressive exhibition of Kandinsky paintings, along with companion Japanese works showing the influence of Kandinsky on art in Japan. They had managed to gather over 70 Kandinsky works that were in Japan.
+The nearby Nagano Prefecture Museum had an impressive exhibition of Kandinsky paintings, along with companion Japanese works showing the influence of Kandinsky on art in Japan. They had managed to gather over 70 Kandinsky works that were in Japan.
 
 ![](https://images.kenchinpurcell.com/nagano-2-03.jpg)
 
-Our stomachs were on a different schedule than Paul and Michiko’s, so Michele and I split off to have a very scenic lunch at the museum’s cafe. They served a single set menu, which that day was a “hamburger”. What they served was a very tender and tasty little meatloaf. We enjoyed our view of the hills above Zenkoji Temple.
+Our stomachs were on a different schedule than Paul and Michiko’s, so Michele and I split off to have a very scenic lunch at the museum’s cafe. They offered a set menu, which that day was a “hamburger”. What they served was a very tender and tasty little meatloaf. We enjoyed our view of the hills above Zenkoji Temple.
 
 ![](https://images.kenchinpurcell.com/nagano-2-02.jpg)
 
@@ -68,3 +68,5 @@ The Nagano area is well known for chestnuts, and at the top of Chuo-dori near th
 Michele and I took some detours on the way back to the hotel. We went down a covered shopping street that would be busy with activity back in Tokyo but here, even on a Saturday afternoon, was pretty quiet. It might be just an old street that needs to be redeveloped, or it might be a sign that the smaller cities aren’t thriving like Tokyo seems to be. Hard to say for a visitor. We did find a cute Shishi on a rock though.
 
 ![](https://images.kenchinpurcell.com/nagano-2-05.jpg)
+
+Dinner that evening was a soba restaurant that also served udon. Michiko is allergic to buckwheat, which is what soba noodles are made from, so we needed an udon (wheat noodle) option. Soba is also a specialty of Nagano, and on our way up the shopping street that morning we saw noodle makers mixing up soba dough by hand, and on our way down we say them rolling out and cutting the soba.

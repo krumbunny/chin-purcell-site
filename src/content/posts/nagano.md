@@ -69,4 +69,4 @@ Michele and I took some detours on the way back to the hotel. We went down a cov
 
 ![](https://images.kenchinpurcell.com/nagano-2-05.jpg)
 
-Dinner that evening was a soba restaurant that also served udon. Michiko is allergic to buckwheat, which is what soba noodles are made from, so we needed an udon (wheat noodle) option. Soba is also a specialty of Nagano, and on our way up the shopping street that morning we saw noodle makers mixing up soba dough by hand, and on our way down we say them rolling out and cutting the soba.
+Dinner that evening was a soba restaurant that also served udon. Michiko is allergic to buckwheat, which is what soba noodles are made from, so we needed an udon (wheat noodle) option. Soba is also a specialty of Nagano, and on our way up the shopping street that morning we saw noodle makers mixing up soba dough by hand, and on our way down we say them rolling out and cutting the soba noodles.

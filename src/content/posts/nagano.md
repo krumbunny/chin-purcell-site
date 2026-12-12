@@ -57,7 +57,7 @@ The nearby Nagano Prefecture Museum had an impressive exhibition of Kandinsky pa
 
 ![](https://images.kenchinpurcell.com/nagano-2-03.jpg)
 
-Our stomachs were on a different schedule than Paul and Michiko’s, so Michele and I split off to have a very scenic lunch at the museum’s cafe. They offered a set menu, which that day was a “hamburger”. What they served was a very tender and tasty little meatloaf. We enjoyed our view of the hills above Zenkoji Temple.
+Our stomachs were on a different schedule than Paul and Michiko’s, so Michele and I split off to have a very scenic lunch at the museum’s cafe. They offered a set menu, which that day was a “hamburger”. What they brought out was a very tender and tasty little meatloaf. We enjoyed our view of the hills above Zenkoji Temple.
 
 ![](https://images.kenchinpurcell.com/nagano-2-02.jpg)
 

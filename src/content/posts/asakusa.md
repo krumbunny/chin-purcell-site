@@ -1,8 +1,13 @@
 ---
-title: "Asakusa"
+title: J26 Asakusa Stopover
 date: 2026-12-14
 category:
   - draft
+  - travel
+heroImage: ''
+heroImageAlt: ''
+tags: []
+description: ''
 ---
 
 — Ken

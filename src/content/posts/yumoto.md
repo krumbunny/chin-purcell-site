@@ -2,7 +2,6 @@
 title: J26 Yumoto Onsen
 date: 2026-12-08T00:00:00Z
 category:
-  - draft
   - travel
 heroImage: https://images.kenchinpurcell.com/yumoto-06.jpg
 heroImageAlt: ''
@@ -12,7 +11,7 @@ description: ''
 
 Our destination was Yumoto Onsen, up in the mountains north of Tokyo, and to get there we first took a train to Nikko. Nikko was the symbolic  seat of the Tokugawa shoguns in the Edo period. Administration happened from Tokyo, and the ceremonial emperor was still in Kyoto, but Nikko was where the first shogun, Tokugawa Ieyasu, was buried and it was in Nikko that regional daimyō were required to build temples and otherwise spend money instead of building their own armies. 
 
-Michele and I had toured the Nikko complex before, visiting where Ieyasu abides, but didn’t venture further up the hill. 
+Michele and I had toured the Nikko complex before, visiting where Ieyasu abides, but didn’t venture further up the hill that time. 
 
 20,000 years ago in the valley above Nikko volcano lava flows blocked the mountain river, creating a scenic big lake (Chūzenji) and a scenic little lake (Yunoko). The ground is still toasty warm underneath, and both areas have many onsens taking advantage of the hot mineral waters flowing from the ground.
 
@@ -28,9 +27,9 @@ I love the centered captains chair for the driver, it seems more futuristic.
 
 {% youtube “https://youtu.be/YLqWVE5jI0Q” “The Tobu Express” %}
 
-It took about a mile of walking up and down the main street to figure out where we were going to eat lunch in Nikko. Most places were closed, we were clearly visiting in the off season, and midweek to boot. We wound up back at the train station for fresh yuba, the Nikko area’s specialty. 
+Once in Nikko it took about a mile of walking up and down the main street to figure out where we were going to eat lunch. Most places were closed; we were clearly visiting in the off season, and midweek to boot. We wound up back at the train station for fresh yuba, the Nikko area’s specialty. 
 
-After lunch was an hour long bus ride up the hill, past lake Chūzenji, to Yumoto Onsen. Where the road meets the lava plug that formed lake Chūzenji the road splits, and each way has a dramatic series of switch backs. You just hope the bus driver is having a good day.
+After lunch was an hour and a half long bus ride up the hill, past lake Chūzenji, to Yumoto Onsen. Where the road meets the lava plug that formed lake Chūzenji the road splits to ascend the wall. Each way has a dramatic series of switch backs, clogged with tourists during fall color season but largely empty now. You just hope the bus driver is having a good day.
 
 ![](https://images.kenchinpurcell.com/yumoto-03.jpg)
 
@@ -40,12 +39,12 @@ Once up at Yumoto we took a walk part way around lake Yunoko, to get some exerci
 
 ![](https://images.kenchinpurcell.com/yumoto-05.jpg)
 
-Mori-no hotel had a direct supply of some very hot milky sulfurous water. Michele and I shared the private onsen bath, which was juuust big enough for the two of us. There was a warning sign next to the inlet not to breathe the fumes. Michiko gave the water a high rating. It felt good on the skin, but it was also a bit stinky.
+Mori-no hotel had a direct supply of some very hot, milky, sulfurous water. Michele and I shared the private onsen bath, which was _juuust_ big enough for the two of us. There was a warning sign next to the inlet not to breathe the sulfur fumes. Michiko gave the water a high rating. It felt good on the skin, but it was also a bit stinky.
 
 ![](https://images.kenchinpurcell.com/yumoto-06.jpg)
 
-The kaiseki dinners at ryokans usually follows a certain a pattern. First is a selection of bit sized appetizers, like wild vegetables or fish roe. An savory egg custard might be next. Then comes sashimi, then a soup, then maybe a fried item like some tempura, winding up with some meat to grill. Mori-no had these large cubes of wagyu. They were delicious but it was a bit too much.
+The kaiseki dinners at ryokans usually follow a pattern. First is a selection of bit sized appetizers, like wild vegetables or fish roe. A savory egg custard with morsels at the bottom might be next. Then comes sashimi, then a soup, then maybe a fried item like some tempura, winding up with some meat to grill. Mori-no’s grill were large cubes of wagyu. They were delicious but it was a bit too much.
 
-In the morning we walked all the way around the lake, mostly in the fog. There were some ducks who looked like they were going to try and stick it out through winter.
+In the morning we walked all the way around the lake, mostly in the fog. There were some ducks on the water who looked like they were going to try and stick it out through winter.
 
 ![](https://images.kenchinpurcell.com/yumoto-07.jpg)

@@ -3,7 +3,6 @@ title: J26 Asakusa Stopover
 date: 2026-12-07T15:00:00Z
 category:
   - travel
-  - draft
 heroImage: https://images.kenchinpurcell.com/asakusa-05.jpg
 heroImageAlt: ''
 tags:

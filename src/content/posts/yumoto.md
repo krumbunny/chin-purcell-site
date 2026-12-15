@@ -48,3 +48,7 @@ The kaiseki dinners at ryokans usually follow a pattern. First is a selection of
 In the morning we walked all the way around the lake, mostly in the fog. There were some ducks on the water who looked like they were going to try and stick it out through winter.
 
 ![](https://images.kenchinpurcell.com/yumoto-07.jpg)
+
+On the far end of the lake from the onsen there is a long flight of steps down the the base of the waterfall. The lava flow that made lake Yunoko is only 7000 years old, really nothing at all geologically. The water has yet to really carve out a waterfall, it is more of a steep cascade down a rock wall.
+
+{% youtube “https://youtube.com/shorts/J0TzxxG-w90?feature=share” “Yumoto Falls” %}

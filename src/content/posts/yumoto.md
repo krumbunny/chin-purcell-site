@@ -55,6 +55,6 @@ In the morning we walked all the way around the lake, mostly in the fog. There w
 
 ![](https://images.kenchinpurcell.com/yumoto-07.jpg)
 
-On the far end of the lake from the onsen there is a long flight of steps down the the base of the waterfall. The lava flow that made lake Yunoko is only 7000 years old, really nothing at all geologically. The water has yet to carve out a waterfall, it is more of a steep cascade down a lava rock wall.
+On the far end of the lake from the onsen there is a long flight of steps down the the base of the waterfall. The lava flow that made lake Yunoko is only 7000 years old, really nothing at all geologically. The water has yet to carve out a cliff, it is more of a steep cascade down a lava rock wall.
 
 {% youtube “https://youtube.com/shorts/J0TzxxG-w90?feature=share” “Yumoto Falls” %}

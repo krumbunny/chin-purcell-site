@@ -26,13 +26,15 @@ Rain and clouds. Our hotel was right at the exit of the Daiya River, maybe a hun
 
 We took in the exhibits hoping the rain would stop, but it didn’t, so we got our umbrellas out and walked over to the nearby waterfall. The view of the waterfall from the top was mediocre, mostly clouds and mist. We rode an elevator a hundred meters down into the rock, then walked out through a tunnel to a viewing platform. Along the way in the tunnel was a small shrine, I’m not sure if it was for the elevator or the waterfall.
 
+Here is Michele with her snazzy Hokusai umbrealla.
+
 ![](https://images.kenchinpurcell.com/lake-chuzenji-02.jpg)
 
 The clouds drifted in and out, giving us brief clear views of the falls. It didn’t seem promising at the top, but I was glad we went down!
 
 ![](https://images.kenchinpurcell.com/lake-chuzenji-03.jpg)
 
-The situation here is more fraught than you might think. The lava rock has been eroding towards the lake, and there were frequent cliff failures on this rock face. The lake here is only about 500 meters away. You can see the water pouring not only over the top of the lava flow but from underneath the formation too. There is an enourmous amount of water not too far away from this cliff.
+The situation here is more fraught than you might think. The lava rock has been eroding towards the lake, and there were frequent cliff failures on this rock face. The lake here is only about 500 meters away. You can see the water pouring not only over the top of the lava flow but from underneath the formation too. There is an enourmous amount of water not too far away from this cliff, enough to scour out all of Nikko’s temples and shrines.
 
 {% youtube “https://youtu.be/S5LhJdJo35E” “ Chūzenji Falls” %}
 
@@ -42,9 +44,11 @@ By the time we got back up to the top we were cold and a little wet. It wasn’t
 
 ![](https://images.kenchinpurcell.com/lake-chuzenji-04.jpg)
 
-It seems most ryokans like to have a distinguishing attribute, something to remember them by. It might be a historic building, or a treehouse onsen in a dramatic setting, and so on. Hana-an on Lake Chūzenji leaned into the area’s diplomatic roots, and served welcoming English tea in fine English teacups. Hana-an was also the most modern hotel of the bunch, it had a great room layout with plenty of counter space. When you entered the toilet room the automatic toilet would be happy to see you; as you entered it opened its own lid and lit up inside and out. Afterwards it would close its own lid and flush itself. It was kind of a robot toilet.
+You can also make amazake from sake leas, the leftovers from sake making.
 
-Here we are at dinner in our yukata. The onsen here is farther away from the source than the day before, and the water wasn’t quite so sufurous (or hot). They liked dramatic presentations for dinner courses.
+It seems most ryokans like to have a distinguishing attribute, something to remember them by. It might be a historic building, or a treehouse onsen in a dramatic setting, and so on. Hana-an on Lake Chūzenji leaned into the area’s diplomatic roots, and served welcoming English tea in fine English teacups. Hana-an was also the most modern hotel of the bunch and it had a great room layout with plenty of counter space. When you entered the toilet room the automatic toilet would be happy to see you; as you came in it opened its own lid and lit up inside and out. Afterwards it would close its own lid and flush itself. It was kind of a robot toilet.
+
+Here we are at dinner in our yukata and hanten. The onsen here is farther away from the source than the day before, and the water wasn’t quite so sufurous (or hot). They liked dramatic presentations for dinner courses.
 
 ![](https://images.kenchinpurcell.com/lake-chuzenji-06.jpg)
 

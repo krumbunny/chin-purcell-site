@@ -41,9 +41,9 @@ Here through the trees you can see Mt. Mitsudake on the left, the volcano that f
 
 ![](https://images.kenchinpurcell.com/yumoto-05.jpg)
 
-In ryokans you leave your street shows at the entrance and use slippers in the hotel. Often the slippers don’t fit, unless you happen to have feet in the one-true-size of Japanese slippers. Walking around and negotiating stairs in the wrong sized slippers can be tricky, and I’m sure people have tripped.
+In ryokans you almost always leave your street shoes at the entrance and use slippers in the hotel. Often the slippers don’t fit, unless you happen to have feet in the one-true-size of Japanese slippers. Walking around and negotiating stairs in the wrong sized slippers can be tricky, and I’m sure people have tripped.
 
-Mori-no hotel did away with this problem by doing away with the slippers. Everyone walks around in their socks on their nice wood floors. The main common areas and dining room had heated floors to keep your feet warm. It wasn’t traditional but I thought it was great, since my feet are much much larger than the one-true-size.
+Mori-no hotel did away with this hazard by doing away with the slippers. Everyone walked around in their socks on their nice wood floors. The main common areas and dining room had heated floors to keep your feet warm. It wasn’t traditional but I thought it was great, since my feet are much much larger than the one-true-size.
 
 Mori-no also  had a direct supply of some very hot, milky, sulfurous bath water. Michele and I shared the private onsen bath, which was _juuust_ big enough for the two of us. There was a warning sign next to the inlet not to breathe the sulfur fumes. Michiko gave the water a high rating. It felt good on the skin, but for us it was also a bit stinky.
 

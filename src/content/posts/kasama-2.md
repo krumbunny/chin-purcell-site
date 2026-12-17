@@ -2,7 +2,6 @@
 title: J26 Kasama
 date: 2026-12-11T00:00:00Z
 category:
-  - draft
   - travel
 heroImage: https://images.kenchinpurcell.com/kasama-2-02.jpg
 heroImageAlt: ''
@@ -13,7 +12,7 @@ tags:
 description: ''
 ---
 
-Kasama wraps itself around a hill, which is mostly a park but has the Ibaraki Ceramics Museum at the summit. Our plan was to take the circulator bus from the train station to the museum, and our ryokan owner drove us down to the bus stop. But then owner looped back around, gave a honk and said climb in, I’ll take you! “Only five minutes”. So we got a ride all the way to the top. 
+Kasama wraps itself around a hill, which is mostly a park but has the Ibaraki Ceramics Museum at the summit. Our plan was to take the circulator bus from the train station to the museum, and our ryokan owner drove us down to the bus stop after breakfast. But then owner looped back around, gave a honk and said climb in, I’ll take you! “Only five minutes”. So we got a ride all the way to the top. 
 
 I remember the museum having a permanent collection, but it didn’t seem to be open. Instead there was an art exhibit by special needs kids. Mostly they had made different kinds of lamps. 
 
@@ -47,6 +46,6 @@ The shop at the top of the hill, next to the museum, was also quite good. I pick
 
 ![](https://images.kenchinpurcell.com/kasama-2-08.jpg)
 
-So Kasama came through after all. Maybe it was the offering I made at this shrine near Gallery Road. Instead of Shishi this shrine had foxes guarding it. I rang the bell and thought of good pottery.
+So Kasama came through after all. Maybe it was the offering I made at this shrine near Gallery Road. Instead of Shishi this shrine had foxes with bibs guarding it. I bowed, clapped twice, rang the bell and thought of good pottery.
 
 ![](https://images.kenchinpurcell.com/kasama-2-09.jpg)

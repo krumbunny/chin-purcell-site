@@ -1,22 +1,48 @@
 ---
-title: "Kasama"
-date: 2026-12-17
+title: J26 On Our Own
+date: 2026-12-10T00:00:00Z
 category:
   - draft
+  - travel
+heroImage: https://images.kenchinpurcell.com/kasama-05.jpg
+heroImageAlt: ''
+tags:
+  - japan
+  - japan26
+  - kasama
+description: ''
 ---
 
-— Ken
+We said goodbye to Paul and Michiko in Nikko. They were going to stay there for a few more days and we were going to move on to Kasama, a pottery town. 
 
-![](https://images.kenchinpurcell.com/kasama-01.jpg)
+Paul and Michiko were great to travel with. Michiko in particular did a great job with translating, finding interesting things to do and putting up with my silly questions. I would get worried that I might be doing something wrong, so I would ask Michiko something like “Should I eat the shrimp before or after the vegetables?” And Michiko would sigh and say “It doesn’t matter”. Except every once in a while it _would_ matter!
 
-![](https://images.kenchinpurcell.com/kasama-02.jpg)
+Getting from Nikko to Kasama involved three local trains, since we were headed from small town to small town. Kasama station was much like I remembered it from 25 years ago.
 
-![](https://images.kenchinpurcell.com/kasama-03.jpg)
+![](https://images.kenchinpurcell.com/kasama-07.jpg)
 
-![](https://images.kenchinpurcell.com/kasama-04.jpg)
+When Michele was on a business trip to Tokyo long ago I tagged along and went up to both Mashiko and Kasama for a day. Mashiko was the more formal pottery town, the seat of the rustic-but-refined “Mingei” movement. Kasama was a little more varied back then, and I had good memories of buying pots.
+
+Lodging choices in Kasama were limited. There was a business hotel with middling reviews and a ryokan with middling reviews. The ryokan was near a laundromat, and we needed to wash a load or two, so I went for Shiroyama ryokan.
 
 ![](https://images.kenchinpurcell.com/kasama-05.jpg)
 
+Shiroyama was an adjustment from super modern Hana-an back at Chūzenji. It was a family-run hotel that had seen better days. Dad spoke some English and was mostly to be found in this living room. As far as I could tell his main job was to greet us every time we came through. They only had one bath, off of an exterior courtyard, that switched on the hour between men and women. I think one of his jobs was probably to keep an eye to make sure people kept to the schedule. Often he was watching TV.
+
 ![](https://images.kenchinpurcell.com/kasama-06.jpg)
 
-![](https://images.kenchinpurcell.com/kasama-07.jpg)
+Owner’s wife was always in the kitchen or cleaning somewhere. We just heard quick Good Morning’s and Thank You’s in Japanese. Owner’s daughter had excellent English and cheerfully served us meals. She was curious why a couple like us were in Kasama, and I said Ceramics! She was great and brought us maps of the town marking ceramic shops and museums.
+
+The food was good but more like home cooking. Here’s a breakfast.
+
+![](https://images.kenchinpurcell.com/kasama-01.jpg)
+
+Our room was a traditional tatami mat setup, with futons to sleep on.
+
+![](https://images.kenchinpurcell.com/kasama-03.jpg)
+
+On the wall was this handprint of two sumo wrestlers, Hakuho and Asashoryu! Hakuho is a famous former Yokozuna (top rank), kind of a controversial wrestler from Mongolia. Below the print was a photo from ten years ago of Hakuho with the owner. It turns out that sumo is popular in Kasama, and all the high schools have a practice ring. The sumo regional road show comes to Kasama every three years, and I guess some rikishi stayed at Shiroyama. We were very impressed.
+
+![](https://images.kenchinpurcell.com/kasama-04.jpg)
+
+As basic as the facility was (three stars?) the owners were extremely nice (five stars!). They helped us with directions, they drove us twice to the train station, they were so friendly.

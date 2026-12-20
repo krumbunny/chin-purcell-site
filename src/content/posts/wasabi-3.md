@@ -1,8 +1,13 @@
 ---
-title: "wasabi"
-date: 2026-12-20
+title: J26 Wasabi
+date: 2026-12-14T00:00:00Z
 category:
   - draft
+  - travel
+heroImage: https://images.kenchinpurcell.com/wasabi-2-03.jpg
+heroImageAlt: ''
+tags: []
+description: ''
 ---
 
 — Ken

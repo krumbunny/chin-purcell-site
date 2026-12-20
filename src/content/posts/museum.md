@@ -2,7 +2,6 @@
 title: J26 An Unexpected Gem
 date: 2026-12-12T00:00:00Z
 category:
-  - draft
   - travel
 heroImage: https://images.kenchinpurcell.com/museum-02.jpg
 heroImageAlt: ''

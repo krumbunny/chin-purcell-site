@@ -1,8 +1,13 @@
 ---
-title: "shuzenji"
+title: J26 Shuzenji
 date: 2026-12-20
 category:
   - draft
+  - travel
+heroImage: ''
+heroImageAlt: ''
+tags: []
+description: ''
 ---
 
 — Ken

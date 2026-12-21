@@ -1,6 +1,6 @@
 ---
 title: J26 Shimoda
-date: 2026-12-20
+date: 2026-12-16T00:00:00Z
 category:
   - draft
   - travel

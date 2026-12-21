@@ -1,8 +1,12 @@
 ---
-title: "fujisan"
+title: fujisan 2
 date: 2026-12-20
 category:
   - draft
+heroImage: ''
+heroImageAlt: ''
+tags: []
+description: ''
 ---
 
 — Ken

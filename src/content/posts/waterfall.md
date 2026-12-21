@@ -4,7 +4,7 @@ date: 2026-12-15T00:00:00Z
 category:
   - draft
   - travel
-heroImage: ''
+heroImage: https://images.kenchinpurcell.com/waterfall2-03.jpg
 heroImageAlt: ''
 tags: []
 description: ''
@@ -14,10 +14,8 @@ description: ''
 
 ![](https://images.kenchinpurcell.com/wasabi-3-08.jpg)
 
+{% youtube “[https://youtu.be/TuX4oyfEkoc?si=LEhwQCpIEHor4cwI](https://youtu.be/TuX4oyfEkoc?si=LEhwQCpIEHor4cwI)” “Ishigesan” %}
 
-![](https://images.kenchinpurcell.com/waterfall5-01.jpg)
-
-![](https://images.kenchinpurcell.com/waterfall5-02.jpg)
 
 ![](https://images.kenchinpurcell.com/waterfall5-03.jpg)
 

@@ -1,6 +1,6 @@
 ---
 title: J26 Shuzenji
-date: 2026-12-20
+date: 2026-12-18T18:00:00Z
 category:
   - draft
   - travel

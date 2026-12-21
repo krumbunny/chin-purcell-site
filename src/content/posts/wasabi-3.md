@@ -5,7 +5,10 @@ category:
   - travel
 heroImage: https://images.kenchinpurcell.com/wasabi-2-03.jpg
 heroImageAlt: ''
-tags: []
+tags:
+  - japan
+  - japan26
+  - izu
 description: ''
 ---
 

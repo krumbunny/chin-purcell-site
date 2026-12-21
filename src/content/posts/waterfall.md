@@ -1,8 +1,9 @@
 ---
-title: waterfall
-date: 2026-12-20
+title: J26 Seven Waterfalls
+date: 2026-12-15T00:00:00Z
 category:
   - draft
+  - travel
 heroImage: ''
 heroImageAlt: ''
 tags: []

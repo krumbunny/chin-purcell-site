@@ -54,7 +54,7 @@ They had wasabi in all the standard lunch dishes (ramen, tonkatsu, etc.), along 
 
 ![](https://images.kenchinpurcell.com/wasabi-2-02.jpg)
 
-Fellow hiker Ian bought some wasabi banana chips, I tried some, and I’m still thinking about them. We’re they _good_? I’m not sure. They were certainly _interesting_. I looked hard for wasabi banana chips for the rest of the trip but never saw them again. An Izu mountain exclusive.
+Fellow hiker Ian bought some wasabi banana chips, I tried some, and I’m still thinking about them. Were they _good_? I’m not sure. They were certainly _interesting_. I looked hard for wasabi banana chips for the rest of the trip but never saw them again. An Izu mountain exclusive.
 
 Our ryokan that night was the epitome of family run hospitality. Think Kasama friendliness but they were also keeping the place in good shape. One of their unique features was cooking over open charcoal in the dining room.
 

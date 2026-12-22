@@ -5,7 +5,10 @@ category:
   - travel
 heroImage: https://images.kenchinpurcell.com/waterfall2-03.jpg
 heroImageAlt: ''
-tags: []
+tags:
+  - japan
+  - japan26
+  - izu
 description: ''
 ---
 
@@ -13,8 +16,9 @@ I suppose with enough internet sleuthing and translating I could put together th
 
 ![](https://images.kenchinpurcell.com/wasabi-3-08.jpg)
 
-Japan is built up enough 
-At the helm was the calm and good natured Ishigesan. He piloted us up to the other side of the tunnel with white glove service.
+Most of Japan is built up enough that a multi day walking tour usually happens in sections. There are parts of the alps above Nagano and up in Hokkaido that you can string together a longer trip, but in places like Izu it is more a day in this park then a day in that park.
+
+At the helm of our vehicle was the calm and good natured Ishigesan. He piloted us up to the other side of the tunnel with white glove service.
 
 {% youtube “[https://youtu.be/TuX4oyfEkoc?si=LEhwQCpIEHor4cwI](https://youtu.be/TuX4oyfEkoc?si=LEhwQCpIEHor4cwI)” “Ishigesan” %}
 
@@ -34,19 +38,19 @@ Here is waterfall number three, called the “Snake Falls” due to the lava col
 
 ![](https://images.kenchinpurcell.com/waterfall5-05.jpg)
 
-At waterfall number four we met up again with our scholar and dancer. Scholar is pining after dancer here, but dancer is not returning the gaze.
+At waterfall number four we met up again with our Tokyo scholar and Izu dancer. Scholar is pining after dancer here, but dancer is not returning the gaze.
 
 ![](https://images.kenchinpurcell.com/waterfall5-06.jpg)
 
-Each waterfall had a little shrine, a Buddha and an offering box. This Buddha looked particularly happy. He’s carrying something on his shoulders and it looks like he’s on a full bag of something. I think he looks prosperous.
+Each waterfall had a little shrine, a Buddha and an offering box. This Buddha at waterfall six looked particularly happy. He’s carrying a gourd on his shoulders and he’s on a full bag of something (rice?). He looks very prosperous.
 
 ![](https://images.kenchinpurcell.com/waterfall5-07.jpg)
 
-There were also weathered Shishi’s along the way.
+After the waterfalls we took our bus back to the coast, where there was a picturesque shrine. These weathered Shishi’s protected the building.
 
 ![](https://images.kenchinpurcell.com/waterfall-02.jpg)
 
-After the waterfalls we took the bus back to the coast, where there was a picturesque shrine torī facing the ocean. By the way, there are three separate words with those four western letters. There’s “tori” meaning bird (or chicken), there is “tōri” (longer o) meaning “coming through”, and there’s “torī” (longer i), the shrine gate.
+On the sea side of the shrine was a torī facing the ocean. That’s “torii”, a long i at the end. I may have mentioned this before, there are three separate words with those four western letters but spelled differently in Japanese. There’s “tori” meaning bird (or chicken), there is “tōri” (longer o) meaning “coming through”, and there’s “torī” (longer i), the shrine gate.
 
 ![](https://images.kenchinpurcell.com/waterfall-04.jpg)
 
@@ -54,12 +58,16 @@ Next to the torī was a ceremonial Shinto rope spanning an inlet.
 
 ![](https://images.kenchinpurcell.com/waterfall-03.jpg)
 
-We were near the town of Shimoda, where Perry first landed in Japan. He lived aboard his ship but traveled into town along a canal to confer with the government at the local shrine. The old way is now called Perry Road.
+We were near the town of Shimoda, where Commodore Perry negotiated as the first open port for American trade with Japan. He lived aboard his ship but traveled into town along a canal that is now called Perry Road.
 
 ![](https://images.kenchinpurcell.com/waterfall-05.jpg)
 
-That evening we stayed at a more modern hotel right on the beach. It was a great location and view, but the cold wind was howling. They had loose modesty bathing wear to put on if you used the rooftop onsen and didn’t want the surfers to see. 
+Perry’s first contact was pretty chill, he just said I’ll be back in a year and get ready to negotiate. Then Perry caught wind that the Russians were about to try to force a treaty, so Perry returned early and steamed right into Tōkyō bay, sending a clear message.
+
+The Shogunate thought it was pretty clever to keep the Americans way out in a backwater in Izu, five days travel by land to Tokyo. Shimoda at the time was a small port where sailors waited for favorable winds. In the end it didn’t really matter, with steamships the Americans could travel at will.
+
+That evening we stayed at a more modern hotel right on the beach. It was a great location and view, but a cold wind was starting to blow. They had loose modesty bathing wear to put on for the rooftop onsen, if you didn’t want the surfers to see you. 
 
 ![](https://images.kenchinpurcell.com/waterfall-06.jpg)
 
-Each room had it’s own little hot onsen with a window to the outside, so we just enjoyed that. It sure was nice after these cool, cloudy and sometimes wet days to warm up in a _hot_ bath.
+Each room though had its own small hot onsen with a window to the outside, so we just enjoyed that instead of the breezy rooftop. It was nice after a cool, cloudy and sometimes wet day to warm up in a _hot_ bath.

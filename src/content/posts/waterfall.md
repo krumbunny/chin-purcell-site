@@ -16,7 +16,7 @@ I suppose with enough internet sleuthing and translating I could put together th
 
 ![](https://images.kenchinpurcell.com/wasabi-3-08.jpg)
 
-Most of Japan is built up enough that a multi day walking tour usually happens in sections. There are parts of the alps above Nagano and up in Hokkaido that you can string together a longer trip, but in places like Izu it is more a day in this park then a day in that park.
+Most of Japan is built up enough that a multi day walking tour usually happens in sections. There are parts of the alps above Nagano and up in Hokkaido that you can string together a longer trip, but in places like the Izu Peninsula it is more a day in this park then a day in that park.
 
 At the helm of our vehicle was the calm and good natured Ishigesan. He piloted us up to the other side of the tunnel with white glove service.
 

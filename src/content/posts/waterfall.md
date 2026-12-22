@@ -16,17 +16,17 @@ I suppose with enough internet sleuthing and translating I could put together th
 
 ![](https://images.kenchinpurcell.com/wasabi-3-08.jpg)
 
-Most of Japan is built up enough that a multi day walking tour usually happens in sections. There are parts of the alps above Nagano and up in Hokkaido that you can string together a longer trip, but in places like the Izu Peninsula it is more a day in this park then a day in that park.
+Most of Japan is built up enough that a multi day walking tour usually happens in sections, skipping the city bits. There are parts of the alps above Nagano and up in Hokkaido that you can string together a longer trip, but in places like the Izu Peninsula it is more a day in this park then a day in that park.
 
 At the helm of our vehicle was the calm and good natured Ishigesan. He piloted us up to the other side of the tunnel with white glove service.
 
 {% youtube “[https://youtu.be/TuX4oyfEkoc?si=LEhwQCpIEHor4cwI](https://youtu.be/TuX4oyfEkoc?si=LEhwQCpIEHor4cwI)” “Ishigesan” %}
 
-From there we walked southwards following another river into a gorge with dramatic lava formations.
+From there we walked southwards from the old stone tunnel, eventually following another river into a gorge with dramatic lava formations.
 
 ![](https://images.kenchinpurcell.com/waterfall5-03.jpg)
 
-The trail left the road and dropped quickly down long wood staircases covered with slightly slippery moss. Along the way were seven waterfalls.
+The trail left the road and dropped down long wood staircases covered with slightly slippery moss. Along the way were seven waterfalls.
 
 {% youtube “ https://youtu.be/U59mSfRZaFQ?si=QXiEu-BQUQoBvAKr” %}
 
@@ -42,7 +42,7 @@ At waterfall number four we met up again with our Tokyo scholar and Izu dancer. 
 
 ![](https://images.kenchinpurcell.com/waterfall5-06.jpg)
 
-Each waterfall had a little shrine, a Buddha and an offering box. This Buddha at waterfall six looked particularly happy. He’s carrying a gourd on his shoulders and he’s on a full bag of something (rice?). He looks very prosperous.
+Each waterfall had a little shrine, a Buddha and an offering box. This Buddha at waterfall six looked particularly happy. He’s carrying a gourd on his shoulders and he’s on a full bag of something (rice?). He is looking very prosperous.
 
 ![](https://images.kenchinpurcell.com/waterfall5-07.jpg)
 
@@ -58,16 +58,16 @@ Next to the torī was a ceremonial Shinto rope spanning an inlet.
 
 ![](https://images.kenchinpurcell.com/waterfall-03.jpg)
 
-We were near the town of Shimoda, where Commodore Perry negotiated as the first open port for American trade with Japan. He lived aboard his ship but traveled into town along a canal that is now called Perry Road.
+We were near the town of Shimoda, which Commodore Perry negotiated as the first open port for American trade with Japan. He lived aboard his ship but traveled into town along a canal that is now called Perry Road.
 
 ![](https://images.kenchinpurcell.com/waterfall-05.jpg)
 
 Perry’s first contact was pretty chill, he just said I’ll be back in a year and get ready to negotiate. Then Perry caught wind that the Russians were about to try to force a treaty, so Perry returned early and steamed right into Tōkyō bay, sending a clear message.
 
-The Shogunate thought it was pretty clever to keep the Americans way out in a backwater in Izu, five days travel by land to Tokyo. Shimoda at the time was a small port where sailors waited for favorable winds. In the end it didn’t really matter, with steamships the Americans could travel at will.
+The Shogunate thought it was pretty clever to keep the Americans way out in a backwater in Izu, five days travel by land to Tokyo. Shimoda at the time was a port where sailors waited for favorable winds. In the end it didn’t really matter, with steamships the Americans could travel at will.
 
-That evening we stayed at a more modern hotel right on the beach. It was a great location and view, but a cold wind was starting to blow. They had loose modesty bathing wear to put on for the rooftop onsen, if you didn’t want the surfers to see you. 
+That evening we stayed at a more modern hotel right on the beach. It was a great location and view, but a cold breeze was picking up. They had loose modesty bathing wear to put on for the rooftop onsen, if you didn’t want the surfers to see you. 
 
 ![](https://images.kenchinpurcell.com/waterfall-06.jpg)
 
-Each room though had its own small hot onsen with a window to the outside, so we just enjoyed that instead of the breezy rooftop. It was nice after a cool, cloudy and sometimes wet day to warm up in a _hot_ bath.
+Each room though had its own small onsen with a window to the outside, so we just enjoyed that instead of the windy rooftop. It was nice after a cool, cloudy and sometimes wet day to warm up in a _hot_ bath.

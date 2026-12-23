@@ -54,7 +54,7 @@ And here was breakfast the next morning. The paper bowl on the left was soy milk
 
 ![](https://images.kenchinpurcell.com/shuzenji-2-03.jpg)
 
-Shuzenji was the first place that Michele's sensei did his first performance of the shishi mai. It was a very fancy ryokan, a couple of levels above the fancy ryokan we were staying at. There's always another level. 
+Shuzenji was the place that Michele's sensei did his first performance of the shishi mai many years ago. It was a very fancy ryokan, a couple of levels above the fancy ryokan we were staying at. There's always another level. 
 
 ![](https://images.kenchinpurcell.com/shuzenji-2-05.jpg)
 

@@ -5,7 +5,11 @@ category:
   - travel
 heroImage: https://images.kenchinpurcell.com/yumoto-06.jpg
 heroImageAlt: ''
-tags: []
+tags:
+  - japan
+  - japan26
+  - onsen
+  - nikko
 description: ''
 ---
 

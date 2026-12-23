@@ -37,15 +37,16 @@ Outside there was a statue of two sumo wrestlers, with a very well polished bott
 
 That night we went to dinner with J.D., an American taiko friend of Michele's who is living in Japan. J.D. is accomplished in both group taiko and traditional Japanese music, including fue. J.D. is now a permanent resident of Japan and is setting up his own studio to teach from. Good fortune J.D.!
 
-The next morning after breakfast I went to the train station to exchange return trip vouchers I had for train tickets on the Keisei Skyliner Express back to Narita Airport. All seats are reserved on the Skyliner and I wanted to get seats on the 11:00 train. It was about 9:00 am. The Keisei line and JR are different companies that share the Nippori station.
+The next morning after breakfast I went to the train station to exchange return trip vouchers I had for train tickets on the Keisei Skyliner Express back to Narita Airport. You have to do this the day of travel. All seats are reserved on the Skyliner and I wanted to get seats on the 11:00 train. It was about 9:00 am. The Keisei line and JR are different companies that share the Nippori station.
 
 Here's what happened:
-- Got in line for two ticket machines outside of the gate, along with other travelers and their suitcases.
+
+- Got in line for two Keisei Skyliner ticket machines outside of the gate, along with other travelers and their suitcases.
 - Get to the front, press the _English_ button, keeps reverting to Japanese, finally get _English_ to stick
-- Broken English instructions. I have two voucher with black magnetic backs
+- Broken English instructions. I have two vouchers with black magnetic backs
 - Go through order process for 11am, get to payment, option to insert a "ticket"
 - Insert voucher, machine goes bzzzt, reject, ticket comes back. Try again. Bzzzt.
-- Between the two machines an 8 inch square door opens, head with a uniform cap pokes out
+- Between the two machines an 8 inch square door opens, and a head with a uniform cap pokes out
 - He says something in Japanese to the effect of “wait”. 
 - I wave my voucher tickets at him, he hand motions wait. 
 - Door partially closes.

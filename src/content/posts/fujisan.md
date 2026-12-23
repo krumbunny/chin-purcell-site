@@ -60,6 +60,6 @@ Like other bamboos sasa spreads by underground rhizomes and crowds out other pla
 
 ![](https://images.kenchinpurcell.com/fujisan-2-04.jpg)
 
-Afterwards we topped at a roadside restroom with yet another great view of the mountain. I'm so glad we got a full day to see all of Mt. Fuji. By the next morning it was covered in clouds again.
+Afterwards we stopped at a roadside restroom with yet another great view of the mountain. I'm so glad we got a full day to see all of Mt. Fuji. By the next morning it was covered in clouds again.
 
 ![](https://images.kenchinpurcell.com/fujisan-2-06.jpg)

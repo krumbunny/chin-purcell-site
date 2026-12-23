@@ -14,7 +14,7 @@ description: ''
 
 It had been a long time since we had seen the sun. December is supposed to be relatively sunny in Japan, but we had hit a two-week stretch of clouds and rain. Friday morning however was clear and sunny, with a fresh westerly breeze kicking up whitecaps on the ocean.
 
-Our bus was back with, but alas Ishigesan (aka Mr. Ishige) had a doctor’s appointment and couldn’t be our driver. Instead we had Fujiyasan, who declared at the start that Fujiyasan guaranteed views of Fujisan. He was right!
+Our bus was back with us, but alas Ishigesan (aka Mr. Ishige) had a doctor’s appointment and couldn’t be our driver. Instead we had Fujiyasan, who declared at the start that Fujiyasan guaranteed views of Fujisan. He was right!
 
 On our way to the trailhead we stopped at a traditional producer of katsuboshi, dried bonito. Traditionally bonito (katsu) is brined and smoked, and then to dry it out even more and make it shelf stable the smoked bonito fillets are covered with koji (rice mold) and cured in the sun, making katsuboshi. Families would buy whole rock hard katsuboshi filets and then shave them at home on their own kitchen plane to make katsuobushi shavings for dashi.
 

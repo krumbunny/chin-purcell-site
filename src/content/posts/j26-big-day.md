@@ -4,15 +4,15 @@ date: 2026-12-03T00:00:00Z
 category:
   - travel
 heroImage: https://images.kenchinpurcell.com/j26-big-day-03.jpg
-heroImageAlt: ''
+heroImageAlt: ""
 tags:
   - japan
   - japan26
   - matsuri
-description: ''
+description: ""
 ---
 
-Day one of Chichibu Matsuri is really just a warmup. On day two the major crowds show up and all of the vendors and yatai are in full swing. 
+Day one of Chichibu Matsuri is really just a warmup. On day two the major crowds show up and all of the vendors and yatai are in full swing.
 
 We were able to book express train tickets up to Chichibu that morning, on the train with the stylish mustard colored seats, but coming back was sold out. The Seibu line does a good job though of running enough regular trains to get everyone home, so we didn’t have worries over getting stranded at the station that evening.
 
@@ -47,10 +47,6 @@ I’ve noted before that most Japanese matsuri feature feats of strength or brav
 Just imagine getting the tall yatai up that slope.
 
 ![](https://images.kenchinpurcell.com/j26-big-day-06.jpg)
-
-This video captures the full process of turning the yatai at a street corner.
-
-{% youtube “https://youtu.be/5C35-IJ713E” “Turning a Yatai” %}
 
 Around noon on day two the floats start assembling at the shrine. Here you can see the tall float making its entrance onto the grounds.
 

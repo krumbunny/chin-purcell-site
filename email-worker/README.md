@@ -1,5 +1,10 @@
+# Web analytics
+
+Enabled web analytic on Dec 31, 2026
+
 # Email → draft post
 
+2
 A Cloudflare Email Worker that turns an email into a draft post.
 
 - **Allowed senders:** `ken@chin-purcell.org`, `kencp@fastmail.com`. The envelope sender and the From: header must both match, and DKIM must pass for that domain. Anything else is bounced.
@@ -11,7 +16,7 @@ A Cloudflare Email Worker that turns an email into a draft post.
 
 ## One-time setup
 
-1. **GitHub token:** create a fine-grained token with access to only `krumbunny/chin-purcell-site` and the permission *Contents: Read and write*.
+1. **GitHub token:** create a fine-grained token with access to only `krumbunny/chin-purcell-site` and the permission _Contents: Read and write_.
 2. **Deploy:**
    ```sh
    cd email-worker
@@ -20,7 +25,7 @@ A Cloudflare Email Worker that turns an email into a draft post.
    npx wrangler secret put GITHUB_TOKEN   # paste the token
    npx wrangler deploy
    ```
-3. **Email Routing:** in the Cloudflare dashboard, open the domain → *Email* → *Email Routing*. Enable it, then add a custom address (something hard to guess, e.g. `post-7k2q@…`) with the action *Send to a Worker* → `email-to-draft`.
+3. **Email Routing:** in the Cloudflare dashboard, open the domain → _Email_ → _Email Routing_. Enable it, then add a custom address (something hard to guess, e.g. `post-7k2q@…`) with the action _Send to a Worker_ → `email-to-draft`.
    ⚠️ Enabling Email Routing replaces the domain's MX records. If the domain already gets mail elsewhere, put the address on a subdomain instead.
 
 ## Debugging

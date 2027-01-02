@@ -4,21 +4,21 @@ date: 2026-12-07T15:00:00Z
 category:
   - travel
 heroImage: https://images.kenchinpurcell.com/asakusa-05.jpg
-heroImageAlt: ''
+heroImageAlt: ""
 tags:
   - japan
   - japan26
   - tokyo
-description: ''
+description: ""
 ---
 
 Our next onsen on the Greatest Hits tour was up above Nikko, too far to easily travel in one day from Yamada Onsen. Since all roads lead to Tokyo we spent an evening in Asakusa.
 
-I’m not sure where to weave this in, but Michiko (and Paul to an extent) really likes a good Japanese bakery. By this point in the trip I think we had already stopped at a couple of bakeries for anpan (bun with sweet bean paste inside) and melonpan (has a crusty dome that looks like a melon). On our way back to Tokyo we stopped at this tasty looking bakery in the Nagano train station that Michiko had her eye on. Here is Michiko with a melonpan and another pastry. 
+I’m not sure where to weave this in, but Michiko (and Paul to an extent) really likes a good Japanese bakery. By this point in the trip I think we had already stopped at a couple of bakeries for anpan (bun with sweet bean paste inside) and melonpan (has a crusty dome that looks like a melon). On our way back to Tokyo we stopped at this tasty looking bakery in the Nagano train station that Michiko had her eye on. Here is Michiko with a melonpan and another pastry.
 
 The Japanese like light and fluffy bread. They don’t go in for a chewy crust, seeds or whole grain loaves.
 
- ![](https://images.kenchinpurcell.com/asakusa-01.jpg)
+![](https://images.kenchinpurcell.com/asakusa-01.jpg)
 
 In Asakusa Michele and I walked to a disappointing sumo shop, which was lacking in any rikishi specific items. The shop owner claimed that wrestler specific items were hard to buy wholesale. The best sumo shop seems to be at the Tokyo sumo stadium, the Kokugikan. Unfortunately the Kokugikan shop keeps very limited and irregular hours that don’t overlap with any of our Tokyo hours this trip.
 

@@ -49,6 +49,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/css");
   eleventyConfig.addPassthroughCopy("src/images");
   eleventyConfig.addPassthroughCopy("src/admin");
+  eleventyConfig.addPassthroughCopy("src/_redirects"); // Cloudflare Pages redirects
   eleventyConfig.addPassthroughCopy({ "node_modules/glightbox/dist": "vendor/glightbox" });
 
   // {{ heroImage | imageUrl(600) }} -> resized copy of an R2 photo
